@@ -1,0 +1,1026 @@
+                              
+         *  *  *              
+      *           *           
+    *               *         
+   *                          
+   *                          
+   *        * * * * * *       
+   *        *         *       
+    *       * * * *  *        
+      *     *      *          
+         *  *  *              
+                              
+This is GF version 3.12.0. 
+Built on linux/x86_64 with ghc-9.6 at 2025-08-13 12:10:46
+Git info: commit fa2826d tag 
+
+Flags: interrupt server c-runtime
+License: see help -license.   
+
+linking ... OK
+
+Languages: MicroLangFunctorGer MicroLangGer
+MicroLang> PredVPS (DetCN aPl_Det (UseN ship_N)) (UseComp (CompAP (PositA new_A)))	Schiffe sind neu	Schiffe sind neu
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA blue_A)))	er ist blau	er ist blau
+PredVPS (UsePron he_Pron) (UseV come_V)	er kommt	er kommt
+PredVPS (DetCN thePl_Det (UseN fish_N)) (ComplV2 see_V2 (UsePron he_Pron))	die Fische sehen ihn	die Fische sehen ihn
+PredVPS (DetCN the_Det (AdjCN (PositA warm_A) (AdjCN (PositA green_A) (UseN cloud_N)))) (ComplV2 love_V2 (UsePron he_Pron))	die warme grüne Wolke liebt ihn	die warme grüne Wolke liebt ihn
+PredVPS (UsePron she_Pron) (ComplV2 teach_V2 (UsePron they_Pron))	sie unterrichtet sie	sie unterrichtet sie
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA ready_A)))	er ist fertig	er ist bereit
+PredVPS (UsePron she_Pron) (ComplV2 understand_V2 (UsePron she_Pron))	sie versteht sie	sie versteht sie
+PredVPS (UsePron she_Pron) (UseV walk_V)	sie geht	sie läuft
+PredVPS (UsePron he_Pron) (UseV jump_V)	er springt	er springt
+PredVPS (DetCN aPl_Det (UseN star_N)) (UseV travel_V)	Sterne reisen	Sterne reisen
+PredVPS (DetCN the_Det (UseN music_N)) (UseV come_V)	die Musik kommt	die Musik kommt
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA ready_A)))	sie ist fertig	sie ist bereit
+PredVPS (DetCN aPl_Det (UseN animal_N)) (UseComp (CompAP (PositA red_A)))	Tiere sind rot	Tiere sind rot
+PredVPS (DetCN the_Det (AdjCN (PositA good_A) (UseN bird_N))) (UseV go_V)	der gute Vogel geht	der gute Vogel geht
+PredVPS (DetCN thePl_Det (AdjCN (PositA yellow_A) (UseN bread_N))) (ComplV2 understand_V2 (DetCN aPl_Det (UseN fish_N)))	die gelben Brote verstehen Fische	die gelben Brote verstehen Fische
+PredVPS (DetCN aPl_Det (UseN river_N)) (ComplV2 find_V2 (UsePron she_Pron))	Flüsse finden sie	Flüsse finden sie
+PredVPS (DetCN a_Det (UseN train_N)) (UseComp (CompAP (PositA young_A)))	ein Zug ist jung	ein Zug ist jung
+PredVPS (DetCN aPl_Det (UseN woman_N)) (ComplV2 see_V2 (DetCN thePl_Det (UseN bike_N)))	Frauen sehen die Fahrräder	Frauen sehen die Fahrräder
+PredVPS (UsePron she_Pron) (UseV travel_V)	sie reist	sie reist
+PredVPS (UsePron she_Pron) (ComplV2 kill_V2 (DetCN thePl_Det (AdjCN (PositA green_A) (UseN child_N))))	sie tötet die grünen Kinder	sie tötet die grünen Kinder
+PredVPS (UsePron he_Pron) (AdvVP (UseV sleep_V) already_Adv)	er schläft schon	er schläft schon
+PredVPS (DetCN aPl_Det (AdjCN (PositA big_A) (AdjCN (PositA hot_A) (UseN music_N)))) (UseComp (CompAP (PositA yellow_A)))	große heiße Musiken sind gelb	großen heißen Musiken sind gelb
+PredVPS (DetCN the_Det (UseN wine_N)) (ComplV2 find_V2 (UsePron he_Pron))	der Wein findet ihn	der Wein findet ihn
+PredVPS (DetCN thePl_Det (UseN girl_N)) (UseComp (CompAP (PositA white_A)))	die Mädchen sind weiß	die Mädchen sind weiß
+PredVPS (UsePron she_Pron) (ComplV2 buy_V2 (DetCN thePl_Det (AdjCN (PositA white_A) (UseN ship_N))))	sie kauft die weißen Schiffe	sie kauft die weißen Schiffe
+PredVPS (DetCN thePl_Det (AdjCN (PositA green_A) (UseN grammar_N))) (UseV come_V)	die grünen Grammatiken kommen	die grünen Grammatiken kommen
+PredVPS (DetCN thePl_Det (UseN fish_N)) (UseComp (CompAP (PositA clean_A)))	die Fische sind rein	die Fische sind sauber
+PredVPS (UsePron they_Pron) (AdvVP (UseV swim_V) now_Adv)	sie schwimmen jetzt	sie schwimmen jetzt
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA bad_A)))	er ist schlecht	er ist schlecht
+PredVPS (UsePron she_Pron) (UseV live_V)	sie lebt	sie lebt
+PredVPS (UsePron she_Pron) (UseV run_V)	sie läuft	sie rennt
+PredVPS (DetCN thePl_Det (AdjCN (PositA black_A) (UseN music_N))) (UseComp (CompAP (PositA hot_A)))	die schwarzen Musiken sind heiß	die schwarzen Musiken sind heiß
+PredVPS (UsePron she_Pron) (UseV come_V)	sie kommt	sie kommt
+PredVPS (DetCN the_Det (UseN wine_N)) (AdvVP (AdvVP (AdvVP (UseV swim_V) now_Adv) (PrepNP in_Prep (UsePron she_Pron))) (PrepNP on_Prep (DetCN the_Det (UseN girl_N))))	der Wein schwimmt jetzt in ihr auf dem Mädchen	der Wein schwimmt jetzt in ihr auf dem Mädchen
+PredVPS (DetCN a_Det (AdjCN (PositA dirty_A) (AdjCN (PositA dirty_A) (UseN boy_N)))) (AdvVP (UseComp (CompAP (PositA dirty_A))) already_Adv)	ein schmutziger schmutziger Junge ist schmutzig schon	ein dreckige dreckige Junge ist dreckig schon
+PredVPS (UsePron they_Pron) (AdvVP (AdvVP (ComplV2 teach_V2 (UsePron he_Pron)) (PrepNP in_Prep (UsePron they_Pron))) now_Adv)	sie unterrichten ihn in ihnen jetzt	sie unterrichten ihn in ihnen jetzt
+PredVPS (UsePron she_Pron) (UseV come_V)	sie kommt	sie kommt
+PredVPS (UsePron he_Pron) (AdvVP (AdvVP (ComplV2 drink_V2 (UsePron they_Pron)) already_Adv) now_Adv)	er trinkt sie schon jetzt	er trinkt sie schon jetzt
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA red_A)))	er ist rot	er ist rot
+PredVPS (UsePron they_Pron) (ComplV2 break_V2 (DetCN thePl_Det (UseN apple_N)))	sie zerschlagen die Äpfel	sie brechen die Äpfel
+PredVPS (UsePron he_Pron) (ComplV2 kill_V2 (DetCN the_Det (UseN animal_N)))	er tötet das Tier	er tötet das Tier
+PredVPS (DetCN thePl_Det (UseN language_N)) (UseComp (CompAP (PositA cold_A)))	die Sprachen sind kalt	die Sprachen sind kalt
+PredVPS (DetCN the_Det (AdjCN (PositA good_A) (AdjCN (PositA black_A) (UseN tree_N)))) (UseComp (CompAP (PositA old_A)))	der gute schwarze Baum ist alt	der gute schwarze Baum ist alt
+PredVPS (DetCN thePl_Det (AdjCN (PositA blue_A) (UseN man_N))) (UseComp (CompAP (PositA clean_A)))	die blauen Männer sind rein	die blauen Männer sind sauber
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA green_A)))	sie sind grün	sie sind grün
+PredVPS (UsePron she_Pron) (ComplV2 drink_V2 (UsePron he_Pron))	sie trinkt ihn	sie trinkt ihn
+PredVPS (UsePron they_Pron) (ComplV2 find_V2 (DetCN thePl_Det (UseN wine_N)))	sie finden die Weine	sie finden die Weine
+PredVPS (DetCN the_Det (AdjCN (PositA warm_A) (UseN boy_N))) (UseV jump_V)	der warme Junge springt	der warme Junge springt
+PredVPS (DetCN thePl_Det (AdjCN (PositA ready_A) (AdjCN (PositA bad_A) (UseN apple_N)))) (UseV go_V)	die fertigen schlechten Äpfel gehen	die bereiten schlechten Äpfel gehen
+PredVPS (UsePron she_Pron) (AdvVP (UseV play_V) now_Adv)	sie spielt jetzt	sie spielt jetzt
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA dirty_A)))	er ist schmutzig	er ist dreckig
+PredVPS (DetCN thePl_Det (UseN sea_N)) (UseV play_V)	die Meere spielen	die Meere spielen
+PredVPS (DetCN thePl_Det (AdjCN (PositA black_A) (AdjCN (PositA clever_A) (UseN cat_N)))) (UseV run_V)	die schwarzen klugen Katzen laufen	die schwarzen schlauen Katzen rennen
+PredVPS (DetCN the_Det (UseN city_N)) (UseV run_V)	die Stadt läuft	die Stadt rennt
+PredVPS (DetCN aPl_Det (UseN train_N)) (AdvVP (UseV sleep_V) already_Adv)	Züge schlafen schon	Züge schlafen schon
+PredVPS (DetCN the_Det (UseN child_N)) (UseComp (CompAP (PositA heavy_A)))	das Kind ist schwer	das Kind ist schwer
+PredVPS (DetCN a_Det (UseN fish_N)) (UseComp (CompAP (PositA small_A)))	ein Fisch ist klein	ein Fisch ist klein
+PredVPS (DetCN the_Det (UseN fire_N)) (UseComp (CompAP (PositA good_A)))	das Feuer ist gut	das Feuer ist gut
+PredVPS (DetCN thePl_Det (AdjCN (PositA green_A) (AdjCN (PositA bad_A) (UseN house_N)))) (ComplV2 break_V2 (DetCN aPl_Det (AdjCN (PositA ready_A) (UseN wine_N))))	die grünen schlechten Häuser zerschlagen fertige Weine	die grünen schlechten Häuser brechen bereiten Weine
+PredVPS (UsePron they_Pron) (UseV walk_V)	sie gehen	sie laufen
+PredVPS (UsePron she_Pron) (UseV swim_V)	sie schwimmt	sie schwimmt
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA green_A)))	er ist grün	er ist grün
+PredVPS (UsePron he_Pron) (UseV travel_V)	er reist	er reist
+PredVPS (DetCN thePl_Det (AdjCN (PositA hot_A) (UseN city_N))) (UseComp (CompAP (PositA clever_A)))	die heißen Städte sind klug	die heißen Städte sind schlau
+PredVPS (UsePron they_Pron) (AdvVP (UseV come_V) already_Adv)	sie kommen schon	sie kommen schon
+PredVPS (UsePron he_Pron) (ComplV2 teach_V2 (DetCN thePl_Det (UseN computer_N)))	er unterrichtet die Rechner	er unterrichtet die Computer
+PredVPS (UsePron she_Pron) (UseV come_V)	sie kommt	sie kommt
+PredVPS (DetCN aPl_Det (AdjCN (PositA new_A) (UseN language_N))) (UseComp (CompAP (PositA small_A)))	neue Sprachen sind klein	neuen Sprachen sind klein
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA ready_A)))	sie ist fertig	sie ist bereit
+PredVPS (DetCN thePl_Det (AdjCN (PositA bad_A) (UseN sea_N))) (ComplV2 love_V2 (UsePron she_Pron))	die schlechten Meere lieben sie	die schlechten Meere lieben sie
+PredVPS (DetCN aPl_Det (UseN beer_N)) (UseComp (CompAP (PositA heavy_A)))	Biere sind schwer	Biere sind schwer
+PredVPS (DetCN thePl_Det (AdjCN (PositA clean_A) (UseN bread_N))) (UseComp (CompAP (PositA hot_A)))	die reinen Brote sind heiß	die sauberen Brote sind heiß
+PredVPS (UsePron she_Pron) (ComplV2 wait_V2 (DetCN thePl_Det (AdjCN (PositA new_A) (UseN friend_N))))	sie wartet auf die neuen Freunde	sie wartet auf die neuen Freunde
+PredVPS (UsePron they_Pron) (AdvVP (ComplV2 read_V2 (DetCN the_Det (UseN bread_N))) already_Adv)	sie lesen das Brot schon	sie lesen das Brot schon
+PredVPS (DetCN aPl_Det (AdjCN (PositA clean_A) (UseN house_N))) (AdvVP (UseV come_V) (PrepNP in_Prep (UsePron they_Pron)))	reine Häuser kommen in ihnen	sauberen Häuser kommen in ihnen
+PredVPS (DetCN aPl_Det (AdjCN (PositA young_A) (UseN train_N))) (ComplV2 eat_V2 (UsePron he_Pron))	junge Züge essen ihn	jungen Züge essen ihn
+PredVPS (DetCN a_Det (AdjCN (PositA bad_A) (UseN house_N))) (UseComp (CompAP (PositA warm_A)))	ein schlechtes Haus ist warm	ein schlechte Haus ist warm
+PredVPS (UsePron they_Pron) (AdvVP (AdvVP (UseV go_V) (PrepNP with_Prep (UsePron they_Pron))) already_Adv)	sie gehen mit ihnen schon	sie gehen mit ihnen schon
+PredVPS (UsePron they_Pron) (ComplV2 wait_V2 (UsePron they_Pron))	sie warten auf sie	sie warten auf sie
+PredVPS (DetCN aPl_Det (AdjCN (PositA good_A) (AdjCN (PositA dirty_A) (UseN house_N)))) (UseComp (CompAP (PositA hot_A)))	gute schmutzige Häuser sind heiß	guten dreckigen Häuser sind heiß
+PredVPS (DetCN the_Det (UseN train_N)) (ComplV2 drink_V2 (UsePron they_Pron))	der Zug trinkt sie	der Zug trinkt sie
+PredVPS (UsePron she_Pron) (ComplV2 understand_V2 (DetCN a_Det (AdjCN (PositA green_A) (UseN car_N))))	sie versteht einen grünen Wagen	sie versteht ein grüne Auto
+PredVPS (UsePron they_Pron) (UseV sleep_V)	sie schlafen	sie schlafen
+PredVPS (UsePron they_Pron) (UseV run_V)	sie laufen	sie rennen
+PredVPS (UsePron he_Pron) (ComplV2 understand_V2 (DetCN thePl_Det (UseN cat_N)))	er versteht die Katzen	er versteht die Katzen
+PredVPS (UsePron he_Pron) (ComplV2 find_V2 (DetCN thePl_Det (UseN horse_N)))	er findet die Pferde	er findet die Pferde
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA old_A)))	sie ist alt	sie ist alt
+PredVPS (UsePron he_Pron) (AdvVP (UseV walk_V) already_Adv)	er geht schon	er läuft schon
+PredVPS (DetCN a_Det (AdjCN (PositA old_A) (AdjCN (PositA cold_A) (UseN apple_N)))) (UseV come_V)	ein alter kalter Apfel kommt	ein alte kalte Apfel kommt
+PredVPS (UsePron he_Pron) (UseV sleep_V)	er schläft	er schläft
+PredVPS (UsePron she_Pron) (UseV swim_V)	sie schwimmt	sie schwimmt
+PredVPS (DetCN thePl_Det (UseN bike_N)) (UseV travel_V)	die Fahrräder reisen	die Fahrräder reisen
+PredVPS (UsePron she_Pron) (UseV run_V)	sie läuft	sie rennt
+PredVPS (UsePron they_Pron) (ComplV2 find_V2 (UsePron he_Pron))	sie finden ihn	sie finden ihn
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA bad_A)))	er ist schlecht	er ist schlecht
+PredVPS (UsePron they_Pron) (ComplV2 see_V2 (UsePron he_Pron))	sie sehen ihn	sie sehen ihn
+PredVPS (UsePron she_Pron) (AdvVP (UseV live_V) (PrepNP with_Prep (DetCN aPl_Det (UseN horse_N))))	sie lebt mit Pferden	sie lebt mit Pferden
+PredVPS (DetCN a_Det (AdjCN (PositA heavy_A) (UseN cat_N))) (ComplV2 kill_V2 (DetCN a_Det (AdjCN (PositA clever_A) (UseN bike_N))))	eine schwere Katze tötet ein kluges Fahrrad	eine schwere Katze tötet ein schlaue Fahrrad
+PredVPS (DetCN aPl_Det (UseN water_N)) (UseV jump_V)	Wasser springen	Wasser springen
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA red_A)))	er ist rot	er ist rot
+PredVPS (DetCN thePl_Det (AdjCN (PositA dirty_A) (UseN animal_N))) (UseV live_V)	die schmutzigen Tiere leben	die dreckigen Tiere leben
+PredVPS (UsePron she_Pron) (ComplV2 buy_V2 (DetCN a_Det (AdjCN (PositA new_A) (UseN horse_N))))	sie kauft ein neues Pferd	sie kauft ein neue Pferd
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA new_A)))	sie sind neu	sie sind neu
+PredVPS (DetCN thePl_Det (UseN water_N)) (UseComp (CompAP (PositA black_A)))	die Wasser sind schwarz	die Wasser sind schwarz
+PredVPS (DetCN a_Det (UseN bread_N)) (ComplV2 understand_V2 (UsePron she_Pron))	ein Brot versteht sie	ein Brot versteht sie
+PredVPS (DetCN aPl_Det (AdjCN (PositA ready_A) (AdjCN (PositA white_A) (UseN beer_N)))) (UseV travel_V)	fertige weiße Biere reisen	bereiten weißen Biere reisen
+PredVPS (UsePron he_Pron) (AdvVP (UseComp (CompAP (PositA yellow_A))) already_Adv)	er ist gelb schon	er ist gelb schon
+PredVPS (DetCN a_Det (UseN child_N)) (ComplV2 wait_V2 (DetCN thePl_Det (AdjCN (PositA clean_A) (UseN river_N))))	ein Kind wartet auf die reinen Flüsse	ein Kind wartet auf die sauberen Flüsse
+PredVPS (DetCN aPl_Det (UseN man_N)) (AdvVP (ComplV2 understand_V2 (DetCN the_Det (UseN animal_N))) (PrepNP on_Prep (UsePron he_Pron)))	Männer verstehen das Tier auf ihm	Männer verstehen das Tier auf ihm
+PredVPS (UsePron he_Pron) (AdvVP (ComplV2 break_V2 (DetCN the_Det (UseN boat_N))) already_Adv)	er zerschlägt das Boot schon	er bricht das Boot schon
+PredVPS (DetCN a_Det (AdjCN (PositA clean_A) (AdjCN (PositA bad_A) (UseN bike_N)))) (UseV walk_V)	ein reines schlechtes Fahrrad geht	ein saubere schlechte Fahrrad läuft
+PredVPS (UsePron she_Pron) (ComplV2 see_V2 (UsePron they_Pron))	sie sieht sie	sie sieht sie
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA big_A)))	sie sind groß	sie sind groß
+PredVPS (DetCN aPl_Det (AdjCN (PositA small_A) (AdjCN (PositA white_A) (UseN ship_N)))) (AdvVP (ComplV2 teach_V2 (DetCN the_Det (UseN fish_N))) (PrepNP on_Prep (DetCN thePl_Det (UseN blood_N))))	kleine weiße Schiffe unterrichten den Fisch auf den Bluten	kleinen weißen Schiffe unterrichten den Fischen auf den Bluten
+PredVPS (UsePron she_Pron) (UseV go_V)	sie geht	sie geht
+PredVPS (UsePron they_Pron) (ComplV2 buy_V2 (DetCN aPl_Det (UseN river_N)))	sie kaufen Flüsse	sie kaufen Flüsse
+PredVPS (DetCN the_Det (UseN house_N)) (ComplV2 break_V2 (DetCN aPl_Det (AdjCN (PositA black_A) (UseN computer_N))))	das Haus zerschlägt schwarze Rechner	das Haus bricht schwarzen Computer
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA small_A)))	er ist klein	er ist klein
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA good_A)))	sie ist gut	sie ist gut
+PredVPS (UsePron he_Pron) (AdvVP (UseComp (CompAP (PositA yellow_A))) already_Adv)	er ist gelb schon	er ist gelb schon
+PredVPS (UsePron he_Pron) (ComplV2 buy_V2 (UsePron he_Pron))	er kauft ihn	er kauft ihn
+PredVPS (UsePron she_Pron) (ComplV2 eat_V2 (DetCN thePl_Det (UseN language_N)))	sie isst die Sprachen	sie isst die Sprachen
+PredVPS (DetCN thePl_Det (AdjCN (PositA red_A) (UseN star_N))) (UseComp (CompAP (PositA heavy_A)))	die roten Sterne sind schwer	die roten Sterne sind schwer
+PredVPS (UsePron he_Pron) (UseV come_V)	er kommt	er kommt
+PredVPS (DetCN the_Det (AdjCN (PositA blue_A) (AdjCN (PositA bad_A) (UseN boat_N)))) (UseComp (CompAP (PositA cold_A)))	das blaue schlechte Boot ist kalt	das blaue schlechte Boot ist kalt
+PredVPS (DetCN a_Det (UseN apple_N)) (ComplV2 break_V2 (DetCN the_Det (UseN ship_N)))	ein Apfel zerschlägt das Schiff	ein Apfel bricht das Schiff
+PredVPS (DetCN the_Det (AdjCN (PositA new_A) (UseN girl_N))) (UseComp (CompAP (PositA red_A)))	das neue Mädchen ist rot	das neue Mädchen ist rot
+PredVPS (UsePron they_Pron) (UseV jump_V)	sie springen	sie springen
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA good_A)))	sie ist gut	sie ist gut
+PredVPS (DetCN the_Det (UseN horse_N)) (UseComp (CompAP (PositA hot_A)))	das Pferd ist heiß	das Pferd ist heiß
+PredVPS (UsePron they_Pron) (ComplV2 teach_V2 (DetCN thePl_Det (AdjCN (PositA heavy_A) (UseN dog_N))))	sie unterrichten die schweren Hunde	sie unterrichten die schweren Hunde
+PredVPS (DetCN thePl_Det (UseN milk_N)) (UseComp (CompAP (PositA heavy_A)))	die Milche sind schwer	die sind schwer
+PredVPS (DetCN thePl_Det (AdjCN (PositA blue_A) (AdjCN (PositA yellow_A) (UseN child_N)))) (UseV jump_V)	die blauen gelben Kinder springen	die blauen gelben Kinder springen
+PredVPS (DetCN a_Det (UseN cow_N)) (AdvVP (UseComp (CompAP (PositA black_A))) now_Adv)	eine Kuh ist schwarz jetzt	eine Kuh ist schwarz jetzt
+PredVPS (UsePron they_Pron) (AdvVP (AdvVP (AdvVP (UseV play_V) now_Adv) already_Adv) now_Adv)	sie spielen jetzt schon jetzt	sie spielen jetzt schon jetzt
+PredVPS (DetCN a_Det (UseN water_N)) (AdvVP (UseComp (CompAP (PositA warm_A))) already_Adv)	ein Wasser ist warm schon	ein Wasser ist warm schon
+PredVPS (DetCN aPl_Det (AdjCN (PositA good_A) (UseN child_N))) (UseV swim_V)	gute Kinder schwimmen	guten Kinder schwimmen
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA good_A)))	er ist gut	er ist gut
+PredVPS (UsePron he_Pron) (ComplV2 break_V2 (UsePron he_Pron))	er zerschlägt ihn	er bricht ihn
+PredVPS (UsePron she_Pron) (ComplV2 find_V2 (UsePron they_Pron))	sie findet sie	sie findet sie
+PredVPS (DetCN a_Det (UseN ship_N)) (UseV travel_V)	ein Schiff reist	ein Schiff reist
+PredVPS (DetCN aPl_Det (UseN woman_N)) (AdvVP (AdvVP (UseV go_V) (PrepNP with_Prep (UsePron he_Pron))) (PrepNP with_Prep (UsePron she_Pron)))	Frauen gehen mit ihm mit ihr	Frauen gehen mit ihm mit ihr
+PredVPS (DetCN aPl_Det (UseN woman_N)) (AdvVP (AdvVP (AdvVP (UseV live_V) already_Adv) now_Adv) already_Adv)	Frauen leben schon jetzt schon	Frauen leben schon jetzt schon
+PredVPS (DetCN the_Det (AdjCN (PositA good_A) (AdjCN (PositA small_A) (UseN flower_N)))) (UseComp (CompAP (PositA red_A)))	die gute kleine Blume ist rot	die gute kleine Blume ist rot
+PredVPS (DetCN a_Det (UseN cloud_N)) (AdvVP (ComplV2 see_V2 (UsePron he_Pron)) now_Adv)	eine Wolke sieht ihn jetzt	eine Wolke sieht ihn jetzt
+PredVPS (DetCN the_Det (UseN flower_N)) (ComplV2 kill_V2 (UsePron they_Pron))	die Blume tötet sie	die Blume tötet sie
+PredVPS (DetCN aPl_Det (UseN bird_N)) (UseV play_V)	Vögel spielen	Vögel spielen
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA new_A)))	sie sind neu	sie sind neu
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA yellow_A)))	sie ist gelb	sie ist gelb
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA good_A)))	er ist gut	er ist gut
+PredVPS (DetCN the_Det (AdjCN (PositA warm_A) (AdjCN (PositA clever_A) (UseN fish_N)))) (ComplV2 eat_V2 (UsePron he_Pron))	der warme kluge Fisch isst ihn	der warme schlaue Fisch isst ihn
+PredVPS (DetCN thePl_Det (UseN beer_N)) (UseV walk_V)	die Biere gehen	die Biere laufen
+PredVPS (UsePron they_Pron) (AdvVP (UseV come_V) already_Adv)	sie kommen schon	sie kommen schon
+PredVPS (UsePron she_Pron) (UseV sleep_V)	sie schläft	sie schläft
+PredVPS (UsePron they_Pron) (ComplV2 see_V2 (DetCN aPl_Det (AdjCN (PositA green_A) (UseN bread_N))))	sie sehen grüne Brote	sie sehen grünen Brote
+PredVPS (UsePron she_Pron) (AdvVP (AdvVP (AdvVP (UseV sleep_V) already_Adv) (PrepNP with_Prep (UsePron he_Pron))) now_Adv)	sie schläft schon mit ihm jetzt	sie schläft schon mit ihm jetzt
+PredVPS (UsePron she_Pron) (ComplV2 break_V2 (UsePron they_Pron))	sie zerschlägt sie	sie bricht sie
+PredVPS (DetCN the_Det (UseN grammar_N)) (AdvVP (AdvVP (UseV go_V) already_Adv) (PrepNP with_Prep (DetCN aPl_Det (UseN cloud_N))))	die Grammatik geht schon mit Wolken	die Grammatik geht schon mit Wolken
+PredVPS (DetCN thePl_Det (AdjCN (PositA clever_A) (AdjCN (PositA warm_A) (UseN apple_N)))) (AdvVP (ComplV2 eat_V2 (UsePron they_Pron)) already_Adv)	die klugen warmen Äpfel essen sie schon	die schlauen warmen Äpfel essen sie schon
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA black_A)))	er ist schwarz	er ist schwarz
+PredVPS (UsePron she_Pron) (ComplV2 eat_V2 (DetCN thePl_Det (UseN star_N)))	sie isst die Sterne	sie isst die Sterne
+PredVPS (DetCN aPl_Det (UseN bike_N)) (UseComp (CompAP (PositA dirty_A)))	Fahrräder sind schmutzig	Fahrräder sind dreckig
+PredVPS (DetCN aPl_Det (AdjCN (PositA small_A) (UseN tree_N))) (UseComp (CompAP (PositA white_A)))	kleine Bäume sind weiß	kleinen Bäume sind weiß
+PredVPS (UsePron he_Pron) (AdvVP (UseV run_V) (PrepNP in_Prep (DetCN aPl_Det (UseN wine_N))))	er läuft in Weinen	er rennt in Weine
+PredVPS (DetCN thePl_Det (UseN grammar_N)) (UseComp (CompAP (PositA clean_A)))	die Grammatiken sind rein	die Grammatiken sind sauber
+PredVPS (DetCN aPl_Det (AdjCN (PositA blue_A) (UseN horse_N))) (AdvVP (UseV jump_V) now_Adv)	blaue Pferde springen jetzt	blauen Pferde springen jetzt
+PredVPS (DetCN aPl_Det (UseN child_N)) (AdvVP (AdvVP (AdvVP (UseV run_V) already_Adv) already_Adv) already_Adv)	Kinder laufen schon schon schon	Kinder rennen schon schon schon
+PredVPS (UsePron he_Pron) (AdvVP (AdvVP (UseV swim_V) (PrepNP in_Prep (UsePron he_Pron))) (PrepNP on_Prep (DetCN the_Det (UseN horse_N))))	er schwimmt in ihm auf dem Pferd	er schwimmt in ihm auf dem Pferd
+PredVPS (UsePron she_Pron) (UseV walk_V)	sie geht	sie läuft
+PredVPS (UsePron he_Pron) (AdvVP (ComplV2 see_V2 (UsePron they_Pron)) (PrepNP with_Prep (UsePron he_Pron)))	er sieht sie mit ihm	er sieht sie mit ihm
+PredVPS (DetCN aPl_Det (AdjCN (PositA cold_A) (AdjCN (PositA white_A) (UseN flower_N)))) (AdvVP (UseComp (CompAP (PositA red_A))) already_Adv)	kalte weiße Blumen sind rot schon	kalten weißen Blumen sind rot schon
+PredVPS (UsePron they_Pron) (AdvVP (UseComp (CompAP (PositA green_A))) (PrepNP with_Prep (UsePron they_Pron)))	sie sind grün mit ihnen	sie sind grün mit ihnen
+PredVPS (DetCN aPl_Det (UseN city_N)) (ComplV2 love_V2 (DetCN a_Det (UseN girl_N)))	Städte lieben ein Mädchen	Städte lieben ein Mädchen
+PredVPS (UsePron he_Pron) (UseV live_V)	er lebt	er lebt
+PredVPS (DetCN aPl_Det (UseN man_N)) (UseComp (CompAP (PositA red_A)))	Männer sind rot	Männer sind rot
+PredVPS (DetCN a_Det (UseN man_N)) (AdvVP (UseV travel_V) now_Adv)	ein Mann reist jetzt	ein Mann reist jetzt
+PredVPS (DetCN the_Det (AdjCN (PositA clean_A) (AdjCN (PositA hot_A) (UseN wine_N)))) (UseComp (CompAP (PositA green_A)))	der reine heiße Wein ist grün	der saubere heiße Wein ist grün
+PredVPS (DetCN thePl_Det (AdjCN (PositA bad_A) (UseN cow_N))) (UseComp (CompAP (PositA warm_A)))	die schlechten Kühe sind warm	die schlechten Kühe sind warm
+PredVPS (DetCN thePl_Det (AdjCN (PositA cold_A) (UseN milk_N))) (AdvVP (UseV run_V) now_Adv)	die kalten Milche laufen jetzt	die kalten rennen jetzt
+PredVPS (DetCN thePl_Det (AdjCN (PositA bad_A) (UseN boy_N))) (UseComp (CompAP (PositA clever_A)))	die schlechten Jungen sind klug	die schlechten Jungen sind schlau
+PredVPS (DetCN the_Det (AdjCN (PositA black_A) (AdjCN (PositA new_A) (UseN tree_N)))) (AdvVP (AdvVP (ComplV2 buy_V2 (UsePron they_Pron)) already_Adv) (PrepNP on_Prep (UsePron they_Pron)))	der schwarze neue Baum kauft sie schon auf ihnen	der schwarze neue Baum kauft sie schon auf ihnen
+PredVPS (UsePron they_Pron) (ComplV2 drink_V2 (DetCN aPl_Det (AdjCN (PositA young_A) (UseN blood_N))))	sie trinken junge Blute	sie trinken jungen Blute
+PredVPS (DetCN the_Det (AdjCN (PositA big_A) (AdjCN (PositA new_A) (UseN woman_N)))) (UseComp (CompAP (PositA dirty_A)))	die große neue Frau ist schmutzig	die große neue Frau ist dreckig
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA ready_A)))	sie ist fertig	sie ist bereit
+PredVPS (UsePron he_Pron) (AdvVP (UseComp (CompAP (PositA green_A))) now_Adv)	er ist grün jetzt	er ist grün jetzt
+PredVPS (DetCN thePl_Det (UseN child_N)) (UseComp (CompAP (PositA clever_A)))	die Kinder sind klug	die Kinder sind schlau
+PredVPS (UsePron she_Pron) (UseV live_V)	sie lebt	sie lebt
+PredVPS (UsePron he_Pron) (UseV live_V)	er lebt	er lebt
+PredVPS (UsePron they_Pron) (ComplV2 understand_V2 (DetCN the_Det (UseN child_N)))	sie verstehen das Kind	sie verstehen das Kind
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA heavy_A)))	sie ist schwer	sie ist schwer
+PredVPS (UsePron they_Pron) (UseV go_V)	sie gehen	sie gehen
+PredVPS (DetCN aPl_Det (UseN ship_N)) (UseComp (CompAP (PositA big_A)))	Schiffe sind groß	Schiffe sind groß
+PredVPS (UsePron he_Pron) (AdvVP (UseV go_V) (PrepNP on_Prep (UsePron she_Pron)))	er geht auf ihr	er geht auf ihr
+PredVPS (UsePron she_Pron) (ComplV2 teach_V2 (UsePron he_Pron))	sie unterrichtet ihn	sie unterrichtet ihn
+PredVPS (UsePron they_Pron) (UseV come_V)	sie kommen	sie kommen
+PredVPS (DetCN aPl_Det (UseN woman_N)) (UseComp (CompAP (PositA cold_A)))	Frauen sind kalt	Frauen sind kalt
+PredVPS (DetCN a_Det (UseN horse_N)) (ComplV2 break_V2 (UsePron he_Pron))	ein Pferd zerschlägt ihn	ein Pferd bricht ihn
+PredVPS (UsePron he_Pron) (AdvVP (UseV play_V) now_Adv)	er spielt jetzt	er spielt jetzt
+PredVPS (UsePron they_Pron) (AdvVP (AdvVP (UseV sleep_V) already_Adv) (PrepNP with_Prep (UsePron she_Pron)))	sie schlafen schon mit ihr	sie schlafen schon mit ihr
+PredVPS (DetCN thePl_Det (AdjCN (PositA red_A) (UseN ship_N))) (UseComp (CompAP (PositA clever_A)))	die roten Schiffe sind klug	die roten Schiffe sind schlau
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA hot_A)))	er ist heiß	er ist heiß
+PredVPS (DetCN thePl_Det (AdjCN (PositA clever_A) (UseN car_N))) (UseV travel_V)	die klugen Wagen reisen	die schlauen Autos reisen
+PredVPS (UsePron they_Pron) (UseV swim_V)	sie schwimmen	sie schwimmen
+PredVPS (DetCN aPl_Det (UseN tree_N)) (ComplV2 read_V2 (UsePron they_Pron))	Bäume lesen sie	Bäume lesen sie
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA ready_A)))	sie sind fertig	sie sind bereit
+PredVPS (UsePron she_Pron) (AdvVP (ComplV2 eat_V2 (UsePron he_Pron)) now_Adv)	sie isst ihn jetzt	sie isst ihn jetzt
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA bad_A)))	er ist schlecht	er ist schlecht
+PredVPS (UsePron he_Pron) (AdvVP (AdvVP (AdvVP (UseV come_V) now_Adv) (PrepNP in_Prep (UsePron he_Pron))) now_Adv)	er kommt jetzt in ihm jetzt	er kommt jetzt in ihm jetzt
+PredVPS (UsePron she_Pron) (UseV live_V)	sie lebt	sie lebt
+PredVPS (DetCN aPl_Det (UseN tree_N)) (ComplV2 break_V2 (DetCN aPl_Det (AdjCN (PositA cold_A) (UseN car_N))))	Bäume zerschlagen kalte Wagen	Bäume brechen kalten Autos
+PredVPS (DetCN a_Det (AdjCN (PositA big_A) (UseN water_N))) (AdvVP (UseV jump_V) (PrepNP in_Prep (UsePron she_Pron)))	ein großes Wasser springt in ihr	ein große Wasser springt in ihr
+PredVPS (UsePron he_Pron) (AdvVP (UseComp (CompAP (PositA yellow_A))) already_Adv)	er ist gelb schon	er ist gelb schon
+PredVPS (DetCN aPl_Det (AdjCN (PositA green_A) (AdjCN (PositA clean_A) (UseN river_N)))) (ComplV2 kill_V2 (DetCN aPl_Det (AdjCN (PositA clever_A) (UseN boat_N))))	grüne reine Flüsse töten kluge Boote	grünen sauberen Flüsse töten schlauen Boote
+PredVPS (UsePron she_Pron) (UseV go_V)	sie geht	sie geht
+PredVPS (DetCN thePl_Det (UseN man_N)) (UseV come_V)	die Männer kommen	die Männer kommen
+PredVPS (UsePron she_Pron) (AdvVP (ComplV2 drink_V2 (DetCN aPl_Det (UseN child_N))) (PrepNP in_Prep (UsePron they_Pron)))	sie trinkt Kinder in ihnen	sie trinkt Kinder in ihnen
+PredVPS (DetCN the_Det (AdjCN (PositA warm_A) (AdjCN (PositA small_A) (UseN music_N)))) (AdvVP (UseComp (CompAP (PositA white_A))) already_Adv)	die warme kleine Musik ist weiß schon	die warme kleine Musik ist weiß schon
+PredVPS (DetCN thePl_Det (AdjCN (PositA good_A) (AdjCN (PositA green_A) (UseN sea_N)))) (UseComp (CompAP (PositA yellow_A)))	die guten grünen Meere sind gelb	die guten grünen Meere sind gelb
+PredVPS (UsePron he_Pron) (ComplV2 wait_V2 (DetCN the_Det (AdjCN (PositA white_A) (UseN star_N))))	er wartet auf den weißen Stern	er wartet auf den weißen Sternen
+PredVPS (UsePron she_Pron) (UseV run_V)	sie läuft	sie rennt
+PredVPS (DetCN thePl_Det (AdjCN (PositA big_A) (UseN sea_N))) (AdvVP (AdvVP (UseV jump_V) now_Adv) now_Adv)	die großen Meere springen jetzt jetzt	die großen Meere springen jetzt jetzt
+PredVPS (DetCN a_Det (UseN city_N)) (ComplV2 see_V2 (DetCN the_Det (UseN cat_N)))	eine Stadt sieht die Katze	eine Stadt sieht die Katze
+PredVPS (DetCN aPl_Det (AdjCN (PositA big_A) (UseN train_N))) (AdvVP (UseComp (CompAP (PositA yellow_A))) already_Adv)	große Züge sind gelb schon	großen Züge sind gelb schon
+PredVPS (DetCN a_Det (UseN computer_N)) (UseComp (CompAP (PositA green_A)))	ein Rechner ist grün	ein Computer ist grün
+PredVPS (UsePron she_Pron) (AdvVP (UseV jump_V) already_Adv)	sie springt schon	sie springt schon
+PredVPS (DetCN the_Det (AdjCN (PositA dirty_A) (AdjCN (PositA old_A) (UseN milk_N)))) (UseV swim_V)	die schmutzige alte Milch schwimmt	die dreckige alte Milch schwimmt
+PredVPS (UsePron she_Pron) (UseV play_V)	sie spielt	sie spielt
+PredVPS (UsePron they_Pron) (UseV go_V)	sie gehen	sie gehen
+PredVPS (UsePron they_Pron) (UseV sleep_V)	sie schlafen	sie schlafen
+PredVPS (UsePron he_Pron) (AdvVP (UseComp (CompAP (PositA red_A))) already_Adv)	er ist rot schon	er ist rot schon
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA hot_A)))	er ist heiß	er ist heiß
+PredVPS (DetCN a_Det (UseN boy_N)) (UseComp (CompAP (PositA good_A)))	ein Junge ist gut	ein Junge ist gut
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA ready_A)))	sie ist fertig	sie ist bereit
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA red_A)))	sie ist rot	sie ist rot
+PredVPS (UsePron they_Pron) (UseV go_V)	sie gehen	sie gehen
+PredVPS (UsePron he_Pron) (UseV walk_V)	er geht	er läuft
+PredVPS (UsePron she_Pron) (ComplV2 teach_V2 (UsePron she_Pron))	sie unterrichtet sie	sie unterrichtet sie
+PredVPS (UsePron he_Pron) (ComplV2 buy_V2 (DetCN a_Det (UseN apple_N)))	er kauft einen Apfel	er kauft einen Apfelen
+PredVPS (DetCN a_Det (UseN language_N)) (AdvVP (UseComp (CompAP (PositA black_A))) (PrepNP with_Prep (UsePron she_Pron)))	eine Sprache ist schwarz mit ihr	eine Sprache ist schwarz mit ihr
+PredVPS (DetCN a_Det (AdjCN (PositA new_A) (UseN river_N))) (ComplV2 kill_V2 (DetCN the_Det (AdjCN (PositA ready_A) (UseN beer_N))))	ein neuer Fluß tötet das fertige Bier	ein neue Fluss tötet das bereite Bier
+PredVPS (DetCN the_Det (UseN boat_N)) (UseComp (CompAP (PositA small_A)))	das Boot ist klein	das Boot ist klein
+PredVPS (DetCN thePl_Det (UseN bird_N)) (UseComp (CompAP (PositA white_A)))	die Vögel sind weiß	die Vögel sind weiß
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA yellow_A)))	sie ist gelb	sie ist gelb
+PredVPS (DetCN a_Det (AdjCN (PositA clever_A) (UseN music_N))) (UseV walk_V)	eine kluge Musik geht	eine schlaue Musik läuft
+PredVPS (DetCN the_Det (AdjCN (PositA red_A) (UseN bike_N))) (ComplV2 find_V2 (UsePron she_Pron))	das rote Fahrrad findet sie	das rote Fahrrad findet sie
+PredVPS (UsePron they_Pron) (UseV go_V)	sie gehen	sie gehen
+PredVPS (UsePron they_Pron) (ComplV2 break_V2 (DetCN the_Det (UseN boy_N)))	sie zerschlagen den Jungen	sie brechen den Jungeen
+PredVPS (DetCN aPl_Det (UseN music_N)) (UseV walk_V)	Musiken gehen	Musiken laufen
+PredVPS (DetCN a_Det (UseN apple_N)) (AdvVP (AdvVP (ComplV2 drink_V2 (UsePron she_Pron)) (PrepNP on_Prep (UsePron they_Pron))) (PrepNP on_Prep (DetCN thePl_Det (UseN sea_N))))	ein Apfel trinkt sie auf ihnen auf den Meeren	ein Apfel trinkt sie auf ihnen auf den Meeren
+PredVPS (UsePron they_Pron) (UseV come_V)	sie kommen	sie kommen
+PredVPS (DetCN aPl_Det (UseN fish_N)) (UseComp (CompAP (PositA bad_A)))	Fische sind schlecht	Fische sind schlecht
+PredVPS (UsePron they_Pron) (AdvVP (UseComp (CompAP (PositA white_A))) now_Adv)	sie sind weiß jetzt	sie sind weiß jetzt
+PredVPS (DetCN thePl_Det (UseN fish_N)) (AdvVP (AdvVP (UseV come_V) already_Adv) (PrepNP on_Prep (DetCN thePl_Det (UseN water_N))))	die Fische kommen schon auf den Wassern	die Fische kommen schon auf den Wassern
+PredVPS (DetCN thePl_Det (AdjCN (PositA heavy_A) (AdjCN (PositA young_A) (UseN bike_N)))) (UseComp (CompAP (PositA blue_A)))	die schweren jungen Fahrräder sind blau	die schweren jungen Fahrräder sind blau
+PredVPS (UsePron they_Pron) (UseV travel_V)	sie reisen	sie reisen
+PredVPS (DetCN aPl_Det (UseN cloud_N)) (UseV sleep_V)	Wolken schlafen	Wolken schlafen
+PredVPS (DetCN thePl_Det (AdjCN (PositA dirty_A) (AdjCN (PositA green_A) (UseN computer_N)))) (UseComp (CompAP (PositA bad_A)))	die schmutzigen grünen Rechner sind schlecht	die dreckigen grünen Computer sind schlecht
+PredVPS (DetCN a_Det (UseN horse_N)) (AdvVP (UseV sleep_V) already_Adv)	ein Pferd schläft schon	ein Pferd schläft schon
+PredVPS (DetCN thePl_Det (AdjCN (PositA young_A) (UseN tree_N))) (ComplV2 break_V2 (UsePron they_Pron))	die jungen Bäume zerschlagen sie	die jungen Bäume brechen sie
+PredVPS (DetCN a_Det (AdjCN (PositA bad_A) (AdjCN (PositA heavy_A) (UseN bread_N)))) (ComplV2 eat_V2 (DetCN aPl_Det (UseN flower_N)))	ein schlechtes schweres Brot isst Blumen	ein schlechte schwere Brot isst Blumen
+PredVPS (DetCN aPl_Det (AdjCN (PositA cold_A) (UseN star_N))) (AdvVP (UseComp (CompAP (PositA young_A))) now_Adv)	kalte Sterne sind jung jetzt	kalten Sterne sind jung jetzt
+PredVPS (DetCN aPl_Det (AdjCN (PositA dirty_A) (UseN star_N))) (UseComp (CompAP (PositA white_A)))	schmutzige Sterne sind weiß	dreckigen Sterne sind weiß
+PredVPS (DetCN the_Det (AdjCN (PositA blue_A) (AdjCN (PositA good_A) (UseN girl_N)))) (UseComp (CompAP (PositA cold_A)))	das blaue gute Mädchen ist kalt	das blaue gute Mädchen ist kalt
+PredVPS (DetCN thePl_Det (UseN milk_N)) (AdvVP (UseV run_V) already_Adv)	die Milche laufen schon	die rennen schon
+PredVPS (DetCN aPl_Det (AdjCN (PositA hot_A) (AdjCN (PositA old_A) (UseN sea_N)))) (UseV sleep_V)	heiße alte Meere schlafen	heißen alten Meere schlafen
+PredVPS (DetCN a_Det (UseN man_N)) (UseV come_V)	ein Mann kommt	ein Mann kommt
+PredVPS (UsePron they_Pron) (ComplV2 kill_V2 (UsePron she_Pron))	sie töten sie	sie töten sie
+PredVPS (DetCN thePl_Det (UseN computer_N)) (UseV live_V)	die Rechner leben	die Computer leben
+PredVPS (DetCN the_Det (AdjCN (PositA small_A) (AdjCN (PositA good_A) (UseN apple_N)))) (ComplV2 teach_V2 (DetCN the_Det (AdjCN (PositA green_A) (UseN bread_N))))	der kleine gute Apfel unterrichtet das grüne Brot	der kleine gute Apfel unterrichtet das grüne Brot
+PredVPS (UsePron they_Pron) (UseV sleep_V)	sie schlafen	sie schlafen
+PredVPS (DetCN a_Det (UseN baby_N)) (UseV come_V)	ein Baby kommt	ein Baby kommt
+PredVPS (DetCN thePl_Det (AdjCN (PositA small_A) (AdjCN (PositA clever_A) (UseN sea_N)))) (ComplV2 wait_V2 (UsePron she_Pron))	die kleinen klugen Meere warten auf sie	die kleinen schlauen Meere warten auf sie
+PredVPS (DetCN aPl_Det (AdjCN (PositA young_A) (AdjCN (PositA warm_A) (UseN star_N)))) (UseV come_V)	junge warme Sterne kommen	jungen warmen Sterne kommen
+PredVPS (DetCN aPl_Det (UseN dog_N)) (UseV live_V)	Hunde leben	Hunde leben
+PredVPS (DetCN aPl_Det (AdjCN (PositA black_A) (AdjCN (PositA yellow_A) (UseN cat_N)))) (ComplV2 find_V2 (DetCN thePl_Det (AdjCN (PositA green_A) (UseN girl_N))))	schwarze gelbe Katzen finden die grünen Mädchen	schwarzen gelben Katzen finden die grünen Mädchen
+PredVPS (DetCN thePl_Det (UseN milk_N)) (UseComp (CompAP (PositA small_A)))	die Milche sind klein	die sind klein
+PredVPS (DetCN the_Det (UseN beer_N)) (ComplV2 eat_V2 (DetCN aPl_Det (AdjCN (PositA good_A) (UseN sea_N))))	das Bier isst gute Meere	das Bier isst guten Meere
+PredVPS (DetCN aPl_Det (UseN sea_N)) (UseV jump_V)	Meere springen	Meere springen
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA hot_A)))	er ist heiß	er ist heiß
+PredVPS (UsePron he_Pron) (AdvVP (ComplV2 break_V2 (DetCN a_Det (UseN fish_N))) now_Adv)	er zerschlägt einen Fisch jetzt	er bricht einen Fischen jetzt
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA ready_A)))	sie ist fertig	sie ist bereit
+PredVPS (DetCN aPl_Det (AdjCN (PositA blue_A) (UseN beer_N))) (UseV walk_V)	blaue Biere gehen	blauen Biere laufen
+PredVPS (DetCN the_Det (AdjCN (PositA yellow_A) (AdjCN (PositA white_A) (UseN boy_N)))) (AdvVP (ComplV2 eat_V2 (DetCN a_Det (UseN wine_N))) now_Adv)	der gelbe weiße Junge isst einen Wein jetzt	der gelbe weiße Junge isst einen Weinen jetzt
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA white_A)))	sie sind weiß	sie sind weiß
+PredVPS (DetCN the_Det (AdjCN (PositA warm_A) (AdjCN (PositA heavy_A) (UseN baby_N)))) (UseComp (CompAP (PositA ready_A)))	das warme schwere Baby ist fertig	das warme schwere Baby ist bereit
+PredVPS (DetCN thePl_Det (UseN cat_N)) (UseV live_V)	die Katzen leben	die Katzen leben
+PredVPS (UsePron they_Pron) (ComplV2 read_V2 (DetCN the_Det (AdjCN (PositA blue_A) (UseN milk_N))))	sie lesen die blaue Milch	sie lesen die blaue Milch
+PredVPS (UsePron he_Pron) (ComplV2 teach_V2 (DetCN thePl_Det (AdjCN (PositA new_A) (UseN tree_N))))	er unterrichtet die neuen Bäume	er unterrichtet die neuen Bäume
+PredVPS (DetCN the_Det (UseN tree_N)) (UseV live_V)	der Baum lebt	der Baum lebt
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA white_A)))	sie sind weiß	sie sind weiß
+PredVPS (DetCN thePl_Det (AdjCN (PositA heavy_A) (AdjCN (PositA small_A) (UseN horse_N)))) (ComplV2 teach_V2 (DetCN a_Det (UseN cow_N)))	die schweren kleinen Pferde unterrichten eine Kuh	die schweren kleinen Pferde unterrichten eine Kuh
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA blue_A)))	sie ist blau	sie ist blau
+PredVPS (DetCN the_Det (AdjCN (PositA hot_A) (UseN train_N))) (UseV swim_V)	der heiße Zug schwimmt	der heiße Zug schwimmt
+PredVPS (DetCN a_Det (UseN girl_N)) (ComplV2 kill_V2 (UsePron he_Pron))	ein Mädchen tötet ihn	ein Mädchen tötet ihn
+PredVPS (DetCN a_Det (AdjCN (PositA good_A) (AdjCN (PositA ready_A) (UseN fish_N)))) (AdvVP (ComplV2 break_V2 (DetCN a_Det (UseN sea_N))) already_Adv)	ein guter fertiger Fisch zerschlägt ein Meer schon	ein gute bereite Fisch bricht ein Meer schon
+PredVPS (DetCN thePl_Det (UseN fish_N)) (ComplV2 buy_V2 (DetCN aPl_Det (UseN sea_N)))	die Fische kaufen Meere	die Fische kaufen Meere
+PredVPS (DetCN aPl_Det (AdjCN (PositA good_A) (AdjCN (PositA cold_A) (UseN tree_N)))) (ComplV2 find_V2 (UsePron they_Pron))	gute kalte Bäume finden sie	guten kalten Bäume finden sie
+PredVPS (UsePron she_Pron) (ComplV2 understand_V2 (DetCN thePl_Det (UseN child_N)))	sie versteht die Kinder	sie versteht die Kinder
+PredVPS (UsePron they_Pron) (AdvVP (AdvVP (AdvVP (UseV sleep_V) now_Adv) already_Adv) (PrepNP with_Prep (DetCN aPl_Det (UseN book_N))))	sie schlafen jetzt schon mit Büchern	sie schlafen jetzt schon mit Büchern
+PredVPS (DetCN thePl_Det (UseN sea_N)) (ComplV2 teach_V2 (UsePron they_Pron))	die Meere unterrichten sie	die Meere unterrichten sie
+PredVPS (DetCN a_Det (UseN fish_N)) (ComplV2 eat_V2 (UsePron he_Pron))	ein Fisch isst ihn	ein Fisch isst ihn
+PredVPS (DetCN the_Det (AdjCN (PositA warm_A) (UseN bread_N))) (UseV swim_V)	das warme Brot schwimmt	das warme Brot schwimmt
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA yellow_A)))	sie sind gelb	sie sind gelb
+PredVPS (UsePron they_Pron) (ComplV2 kill_V2 (DetCN thePl_Det (UseN girl_N)))	sie töten die Mädchen	sie töten die Mädchen
+PredVPS (DetCN thePl_Det (UseN woman_N)) (UseComp (CompAP (PositA green_A)))	die Frauen sind grün	die Frauen sind grün
+PredVPS (DetCN a_Det (AdjCN (PositA green_A) (UseN star_N))) (UseV run_V)	ein grüner Stern läuft	ein grüne Stern rennt
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA black_A)))	er ist schwarz	er ist schwarz
+PredVPS (DetCN thePl_Det (UseN fire_N)) (UseComp (CompAP (PositA warm_A)))	die Feuer sind warm	die Feuer sind warm
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA new_A)))	sie ist neu	sie ist neu
+PredVPS (DetCN thePl_Det (UseN beer_N)) (UseComp (CompAP (PositA heavy_A)))	die Biere sind schwer	die Biere sind schwer
+PredVPS (DetCN a_Det (UseN book_N)) (AdvVP (ComplV2 kill_V2 (UsePron she_Pron)) (PrepNP in_Prep (UsePron he_Pron)))	ein Buch tötet sie in ihm	ein Buch tötet sie in ihm
+PredVPS (DetCN a_Det (AdjCN (PositA green_A) (UseN fish_N))) (UseComp (CompAP (PositA green_A)))	ein grüner Fisch ist grün	ein grüne Fisch ist grün
+PredVPS (DetCN a_Det (AdjCN (PositA warm_A) (UseN fire_N))) (ComplV2 read_V2 (DetCN thePl_Det (UseN beer_N)))	ein warmes Feuer liest die Biere	ein warme Feuer liest die Biere
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA small_A)))	er ist klein	er ist klein
+PredVPS (UsePron she_Pron) (UseV come_V)	sie kommt	sie kommt
+PredVPS (DetCN aPl_Det (AdjCN (PositA new_A) (AdjCN (PositA blue_A) (UseN boy_N)))) (ComplV2 wait_V2 (UsePron they_Pron))	neue blaue Jungen warten auf sie	neuen blauen Jungen warten auf sie
+PredVPS (DetCN thePl_Det (AdjCN (PositA dirty_A) (UseN beer_N))) (UseComp (CompAP (PositA dirty_A)))	die schmutzigen Biere sind schmutzig	die dreckigen Biere sind dreckig
+PredVPS (DetCN aPl_Det (UseN bread_N)) (UseComp (CompAP (PositA cold_A)))	Brote sind kalt	Brote sind kalt
+PredVPS (UsePron she_Pron) (UseV swim_V)	sie schwimmt	sie schwimmt
+PredVPS (UsePron she_Pron) (UseV go_V)	sie geht	sie geht
+PredVPS (UsePron they_Pron) (ComplV2 break_V2 (DetCN thePl_Det (UseN cat_N)))	sie zerschlagen die Katzen	sie brechen die Katzen
+PredVPS (DetCN the_Det (AdjCN (PositA small_A) (AdjCN (PositA ready_A) (UseN animal_N)))) (AdvVP (ComplV2 break_V2 (DetCN the_Det (UseN animal_N))) already_Adv)	das kleine fertige Tier zerschlägt das Tier schon	das kleine bereite Tier bricht das Tier schon
+PredVPS (UsePron he_Pron) (AdvVP (ComplV2 see_V2 (UsePron he_Pron)) already_Adv)	er sieht ihn schon	er sieht ihn schon
+PredVPS (UsePron he_Pron) (UseV walk_V)	er geht	er läuft
+PredVPS (UsePron he_Pron) (AdvVP (AdvVP (AdvVP (UseV sleep_V) now_Adv) (PrepNP with_Prep (UsePron they_Pron))) already_Adv)	er schläft jetzt mit ihnen schon	er schläft jetzt mit ihnen schon
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA yellow_A)))	er ist gelb	er ist gelb
+PredVPS (UsePron he_Pron) (ComplV2 love_V2 (UsePron he_Pron))	er liebt ihn	er liebt ihn
+PredVPS (UsePron he_Pron) (ComplV2 read_V2 (DetCN thePl_Det (AdjCN (PositA red_A) (UseN animal_N))))	er liest die roten Tiere	er liest die roten Tiere
+PredVPS (UsePron she_Pron) (AdvVP (ComplV2 see_V2 (UsePron they_Pron)) (PrepNP on_Prep (DetCN a_Det (UseN water_N))))	sie sieht sie auf einem Wasser	sie sieht sie auf einem Wasser
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA blue_A)))	sie sind blau	sie sind blau
+PredVPS (UsePron she_Pron) (AdvVP (ComplV2 eat_V2 (DetCN the_Det (UseN wine_N))) now_Adv)	sie isst den Wein jetzt	sie isst den Weinen jetzt
+PredVPS (UsePron they_Pron) (AdvVP (UseV come_V) now_Adv)	sie kommen jetzt	sie kommen jetzt
+PredVPS (UsePron she_Pron) (UseV walk_V)	sie geht	sie läuft
+PredVPS (DetCN thePl_Det (UseN computer_N)) (UseV jump_V)	die Rechner springen	die Computer springen
+PredVPS (DetCN thePl_Det (UseN water_N)) (UseV go_V)	die Wasser gehen	die Wasser gehen
+PredVPS (UsePron they_Pron) (ComplV2 see_V2 (UsePron he_Pron))	sie sehen ihn	sie sehen ihn
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA bad_A)))	sie ist schlecht	sie ist schlecht
+PredVPS (DetCN the_Det (UseN apple_N)) (UseComp (CompAP (PositA ready_A)))	der Apfel ist fertig	der Apfel ist bereit
+PredVPS (UsePron they_Pron) (ComplV2 teach_V2 (UsePron he_Pron))	sie unterrichten ihn	sie unterrichten ihn
+PredVPS (UsePron they_Pron) (AdvVP (AdvVP (AdvVP (UseV run_V) already_Adv) (PrepNP on_Prep (UsePron they_Pron))) now_Adv)	sie laufen schon auf ihnen jetzt	sie rennen schon auf ihnen jetzt
+PredVPS (DetCN a_Det (UseN milk_N)) (UseV go_V)	eine Milch geht	eine Milch geht
+PredVPS (DetCN thePl_Det (AdjCN (PositA dirty_A) (UseN man_N))) (ComplV2 find_V2 (DetCN aPl_Det (AdjCN (PositA white_A) (UseN bird_N))))	die schmutzigen Männer finden weiße Vögel	die dreckigen Männer finden weißen Vögel
+PredVPS (DetCN a_Det (UseN star_N)) (UseV travel_V)	ein Stern reist	ein Stern reist
+PredVPS (DetCN thePl_Det (UseN bird_N)) (UseV play_V)	die Vögel spielen	die Vögel spielen
+PredVPS (DetCN thePl_Det (UseN sea_N)) (UseComp (CompAP (PositA clean_A)))	die Meere sind rein	die Meere sind sauber
+PredVPS (DetCN thePl_Det (UseN horse_N)) (UseComp (CompAP (PositA black_A)))	die Pferde sind schwarz	die Pferde sind schwarz
+PredVPS (DetCN thePl_Det (UseN milk_N)) (UseComp (CompAP (PositA clean_A)))	die Milche sind rein	die sind sauber
+PredVPS (DetCN the_Det (AdjCN (PositA big_A) (UseN language_N))) (UseComp (CompAP (PositA clever_A)))	die große Sprache ist klug	die große Sprache ist schlau
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA warm_A)))	sie sind warm	sie sind warm
+PredVPS (DetCN the_Det (AdjCN (PositA small_A) (AdjCN (PositA ready_A) (UseN man_N)))) (AdvVP (UseComp (CompAP (PositA red_A))) (PrepNP with_Prep (UsePron she_Pron)))	der kleine fertige Mann ist rot mit ihr	der kleine bereite Mann ist rot mit ihr
+PredVPS (DetCN aPl_Det (UseN boat_N)) (UseComp (CompAP (PositA clever_A)))	Boote sind klug	Boote sind schlau
+PredVPS (DetCN thePl_Det (UseN ship_N)) (UseV come_V)	die Schiffe kommen	die Schiffe kommen
+PredVPS (UsePron he_Pron) (ComplV2 kill_V2 (UsePron they_Pron))	er tötet sie	er tötet sie
+PredVPS (DetCN the_Det (AdjCN (PositA hot_A) (UseN car_N))) (UseV run_V)	der heiße Wagen läuft	das heiße Auto rennt
+PredVPS (UsePron he_Pron) (ComplV2 break_V2 (DetCN aPl_Det (AdjCN (PositA dirty_A) (UseN wine_N))))	er zerschlägt schmutzige Weine	er bricht dreckigen Weine
+PredVPS (DetCN aPl_Det (UseN beer_N)) (UseComp (CompAP (PositA yellow_A)))	Biere sind gelb	Biere sind gelb
+PredVPS (DetCN the_Det (AdjCN (PositA white_A) (UseN cat_N))) (UseV jump_V)	die weiße Katze springt	die weiße Katze springt
+PredVPS (DetCN the_Det (AdjCN (PositA warm_A) (UseN fish_N))) (ComplV2 see_V2 (UsePron he_Pron))	der warme Fisch sieht ihn	der warme Fisch sieht ihn
+PredVPS (UsePron they_Pron) (UseV travel_V)	sie reisen	sie reisen
+PredVPS (UsePron she_Pron) (ComplV2 teach_V2 (UsePron he_Pron))	sie unterrichtet ihn	sie unterrichtet ihn
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA white_A)))	sie ist weiß	sie ist weiß
+PredVPS (DetCN the_Det (UseN music_N)) (ComplV2 buy_V2 (UsePron she_Pron))	die Musik kauft sie	die Musik kauft sie
+PredVPS (UsePron they_Pron) (UseV swim_V)	sie schwimmen	sie schwimmen
+PredVPS (UsePron he_Pron) (UseV swim_V)	er schwimmt	er schwimmt
+PredVPS (UsePron he_Pron) (ComplV2 teach_V2 (UsePron she_Pron))	er unterrichtet sie	er unterrichtet sie
+PredVPS (UsePron they_Pron) (UseV sleep_V)	sie schlafen	sie schlafen
+PredVPS (DetCN thePl_Det (UseN computer_N)) (UseComp (CompAP (PositA clean_A)))	die Rechner sind rein	die Computer sind sauber
+PredVPS (DetCN thePl_Det (AdjCN (PositA blue_A) (AdjCN (PositA young_A) (UseN child_N)))) (AdvVP (ComplV2 wait_V2 (UsePron he_Pron)) already_Adv)	die blauen jungen Kinder warten auf ihn schon	die blauen jungen Kinder warten auf ihn schon
+PredVPS (DetCN a_Det (AdjCN (PositA small_A) (AdjCN (PositA yellow_A) (UseN apple_N)))) (ComplV2 wait_V2 (UsePron they_Pron))	ein kleiner gelber Apfel wartet auf sie	ein kleine gelbe Apfel wartet auf sie
+PredVPS (DetCN the_Det (AdjCN (PositA small_A) (UseN river_N))) (UseV live_V)	der kleine Fluß lebt	der kleine Fluss lebt
+PredVPS (DetCN a_Det (AdjCN (PositA red_A) (AdjCN (PositA yellow_A) (UseN city_N)))) (ComplV2 read_V2 (DetCN aPl_Det (AdjCN (PositA blue_A) (UseN house_N))))	eine rote gelbe Stadt liest blaue Häuser	eine rote gelbe Stadt liest blauen Häuser
+PredVPS (UsePron they_Pron) (AdvVP (ComplV2 buy_V2 (UsePron he_Pron)) now_Adv)	sie kaufen ihn jetzt	sie kaufen ihn jetzt
+PredVPS (DetCN aPl_Det (AdjCN (PositA blue_A) (AdjCN (PositA blue_A) (UseN cat_N)))) (UseV live_V)	blaue blaue Katzen leben	blauen blauen Katzen leben
+PredVPS (DetCN a_Det (AdjCN (PositA dirty_A) (AdjCN (PositA clean_A) (UseN fish_N)))) (UseV come_V)	ein schmutziger reiner Fisch kommt	ein dreckige saubere Fisch kommt
+PredVPS (UsePron he_Pron) (UseV go_V)	er geht	er geht
+PredVPS (DetCN thePl_Det (UseN city_N)) (ComplV2 drink_V2 (DetCN a_Det (UseN bird_N)))	die Städte trinken einen Vogel	die Städte trinken einen Vogelen
+PredVPS (DetCN aPl_Det (UseN grammar_N)) (UseV go_V)	Grammatiken gehen	Grammatiken gehen
+PredVPS (DetCN a_Det (AdjCN (PositA ready_A) (AdjCN (PositA heavy_A) (UseN wine_N)))) (UseV live_V)	ein fertiger schwerer Wein lebt	ein bereite schwere Wein lebt
+PredVPS (DetCN the_Det (UseN friend_N)) (UseComp (CompAP (PositA ready_A)))	der Freund ist fertig	der Freund ist bereit
+PredVPS (DetCN thePl_Det (UseN milk_N)) (AdvVP (ComplV2 see_V2 (UsePron she_Pron)) already_Adv)	die Milche sehen sie schon	die sehen sie schon
+PredVPS (DetCN thePl_Det (UseN fire_N)) (ComplV2 see_V2 (DetCN aPl_Det (AdjCN (PositA bad_A) (UseN river_N))))	die Feuer sehen schlechte Flüsse	die Feuer sehen schlechten Flüsse
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA small_A)))	er ist klein	er ist klein
+PredVPS (UsePron they_Pron) (ComplV2 drink_V2 (UsePron he_Pron))	sie trinken ihn	sie trinken ihn
+PredVPS (DetCN the_Det (UseN language_N)) (ComplV2 read_V2 (DetCN thePl_Det (UseN book_N)))	die Sprache liest die Bücher	die Sprache liest die Bücher
+PredVPS (DetCN the_Det (AdjCN (PositA bad_A) (AdjCN (PositA young_A) (UseN animal_N)))) (ComplV2 drink_V2 (UsePron he_Pron))	das schlechte junge Tier trinkt ihn	das schlechte junge Tier trinkt ihn
+PredVPS (UsePron she_Pron) (UseV travel_V)	sie reist	sie reist
+PredVPS (DetCN a_Det (UseN sea_N)) (AdvVP (ComplV2 eat_V2 (DetCN the_Det (UseN horse_N))) already_Adv)	ein Meer isst das Pferd schon	ein Meer isst das Pferd schon
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA big_A)))	sie ist groß	sie ist groß
+PredVPS (DetCN the_Det (AdjCN (PositA green_A) (UseN bike_N))) (AdvVP (UseComp (CompAP (PositA warm_A))) now_Adv)	das grüne Fahrrad ist warm jetzt	das grüne Fahrrad ist warm jetzt
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA clever_A)))	sie sind klug	sie sind schlau
+PredVPS (UsePron they_Pron) (AdvVP (UseComp (CompAP (PositA black_A))) already_Adv)	sie sind schwarz schon	sie sind schwarz schon
+PredVPS (DetCN a_Det (AdjCN (PositA young_A) (AdjCN (PositA black_A) (UseN city_N)))) (AdvVP (UseV jump_V) (PrepNP on_Prep (UsePron she_Pron)))	eine junge schwarze Stadt springt auf ihr	eine junge schwarze Stadt springt auf ihr
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA hot_A)))	sie ist heiß	sie ist heiß
+PredVPS (DetCN the_Det (UseN bird_N)) (UseV jump_V)	der Vogel springt	der Vogel springt
+PredVPS (DetCN a_Det (AdjCN (PositA cold_A) (UseN beer_N))) (UseV run_V)	ein kaltes Bier läuft	ein kalte Bier rennt
+PredVPS (UsePron they_Pron) (UseV walk_V)	sie gehen	sie laufen
+PredVPS (DetCN a_Det (UseN car_N)) (ComplV2 understand_V2 (DetCN aPl_Det (AdjCN (PositA blue_A) (UseN house_N))))	ein Wagen versteht blaue Häuser	ein Auto versteht blauen Häuser
+PredVPS (UsePron he_Pron) (ComplV2 find_V2 (DetCN thePl_Det (AdjCN (PositA cold_A) (UseN child_N))))	er findet die kalten Kinder	er findet die kalten Kinder
+PredVPS (DetCN thePl_Det (UseN river_N)) (UseV travel_V)	die Flüsse reisen	die Flüsse reisen
+PredVPS (DetCN thePl_Det (AdjCN (PositA new_A) (AdjCN (PositA green_A) (UseN car_N)))) (UseComp (CompAP (PositA good_A)))	die neuen grünen Wagen sind gut	die neuen grünen Autos sind gut
+PredVPS (DetCN aPl_Det (UseN bike_N)) (AdvVP (UseV sleep_V) (PrepNP in_Prep (UsePron they_Pron)))	Fahrräder schlafen in ihnen	Fahrräder schlafen in ihnen
+PredVPS (DetCN a_Det (AdjCN (PositA clever_A) (UseN beer_N))) (ComplV2 see_V2 (UsePron she_Pron))	ein kluges Bier sieht sie	ein schlaue Bier sieht sie
+PredVPS (UsePron she_Pron) (ComplV2 break_V2 (UsePron she_Pron))	sie zerschlägt sie	sie bricht sie
+PredVPS (UsePron he_Pron) (ComplV2 love_V2 (UsePron she_Pron))	er liebt sie	er liebt sie
+PredVPS (DetCN aPl_Det (AdjCN (PositA blue_A) (UseN man_N))) (AdvVP (ComplV2 break_V2 (DetCN thePl_Det (UseN house_N))) (PrepNP on_Prep (DetCN the_Det (UseN grammar_N))))	blaue Männer zerschlagen die Häuser auf der Grammatik	blauen Männer brechen die Häuser auf der Grammatik
+PredVPS (UsePron they_Pron) (UseV come_V)	sie kommen	sie kommen
+PredVPS (DetCN aPl_Det (UseN milk_N)) (UseComp (CompAP (PositA bad_A)))	Milche sind schlecht	sind schlecht
+PredVPS (DetCN the_Det (UseN animal_N)) (AdvVP (UseComp (CompAP (PositA warm_A))) (PrepNP in_Prep (UsePron she_Pron)))	das Tier ist warm in ihr	das Tier ist warm in ihr
+PredVPS (UsePron he_Pron) (UseV come_V)	er kommt	er kommt
+PredVPS (UsePron she_Pron) (UseV travel_V)	sie reist	sie reist
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA bad_A)))	sie ist schlecht	sie ist schlecht
+PredVPS (DetCN the_Det (AdjCN (PositA yellow_A) (UseN child_N))) (ComplV2 see_V2 (UsePron they_Pron))	das gelbe Kind sieht sie	das gelbe Kind sieht sie
+PredVPS (DetCN a_Det (AdjCN (PositA dirty_A) (UseN boy_N))) (ComplV2 kill_V2 (UsePron she_Pron))	ein schmutziger Junge tötet sie	ein dreckige Junge tötet sie
+PredVPS (UsePron he_Pron) (AdvVP (UseV travel_V) now_Adv)	er reist jetzt	er reist jetzt
+PredVPS (UsePron she_Pron) (AdvVP (UseV live_V) (PrepNP with_Prep (UsePron he_Pron)))	sie lebt mit ihm	sie lebt mit ihm
+PredVPS (UsePron she_Pron) (UseV walk_V)	sie geht	sie läuft
+PredVPS (DetCN the_Det (UseN cloud_N)) (ComplV2 love_V2 (DetCN aPl_Det (UseN animal_N)))	die Wolke liebt Tiere	die Wolke liebt Tiere
+PredVPS (DetCN aPl_Det (UseN ship_N)) (UseV travel_V)	Schiffe reisen	Schiffe reisen
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA clever_A)))	er ist klug	er ist schlau
+PredVPS (UsePron they_Pron) (ComplV2 eat_V2 (UsePron he_Pron))	sie essen ihn	sie essen ihn
+PredVPS (UsePron he_Pron) (ComplV2 love_V2 (UsePron he_Pron))	er liebt ihn	er liebt ihn
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA clean_A)))	sie ist rein	sie ist sauber
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA small_A)))	sie sind klein	sie sind klein
+PredVPS (UsePron he_Pron) (UseV swim_V)	er schwimmt	er schwimmt
+PredVPS (DetCN a_Det (AdjCN (PositA dirty_A) (UseN ship_N))) (UseV sleep_V)	ein schmutziges Schiff schläft	ein dreckige Schiff schläft
+PredVPS (UsePron she_Pron) (ComplV2 eat_V2 (DetCN thePl_Det (AdjCN (PositA green_A) (UseN wine_N))))	sie isst die grünen Weine	sie isst die grünen Weine
+PredVPS (UsePron he_Pron) (UseV travel_V)	er reist	er reist
+PredVPS (DetCN aPl_Det (AdjCN (PositA good_A) (UseN baby_N))) (AdvVP (ComplV2 kill_V2 (DetCN the_Det (UseN ship_N))) already_Adv)	gute Babies töten das Schiff schon	guten Babys töten das Schiff schon
+PredVPS (UsePron they_Pron) (UseV swim_V)	sie schwimmen	sie schwimmen
+PredVPS (UsePron they_Pron) (AdvVP (ComplV2 understand_V2 (UsePron he_Pron)) already_Adv)	sie verstehen ihn schon	sie verstehen ihn schon
+PredVPS (UsePron she_Pron) (AdvVP (ComplV2 love_V2 (DetCN thePl_Det (UseN cow_N))) now_Adv)	sie liebt die Kühe jetzt	sie liebt die Kühe jetzt
+PredVPS (DetCN a_Det (AdjCN (PositA white_A) (UseN friend_N))) (UseV go_V)	ein weißer Freund geht	ein weiße Freund geht
+PredVPS (DetCN a_Det (UseN ship_N)) (AdvVP (UseV go_V) (PrepNP with_Prep (UsePron they_Pron)))	ein Schiff geht mit ihnen	ein Schiff geht mit ihnen
+PredVPS (DetCN a_Det (AdjCN (PositA green_A) (UseN grammar_N))) (UseComp (CompAP (PositA small_A)))	eine grüne Grammatik ist klein	eine grüne Grammatik ist klein
+PredVPS (UsePron he_Pron) (AdvVP (ComplV2 find_V2 (UsePron she_Pron)) already_Adv)	er findet sie schon	er findet sie schon
+PredVPS (UsePron she_Pron) (UseV live_V)	sie lebt	sie lebt
+PredVPS (DetCN aPl_Det (UseN language_N)) (UseV jump_V)	Sprachen springen	Sprachen springen
+PredVPS (UsePron she_Pron) (AdvVP (UseComp (CompAP (PositA green_A))) already_Adv)	sie ist grün schon	sie ist grün schon
+PredVPS (DetCN the_Det (UseN bird_N)) (AdvVP (ComplV2 wait_V2 (UsePron he_Pron)) already_Adv)	der Vogel wartet auf ihn schon	der Vogel wartet auf ihn schon
+PredVPS (UsePron they_Pron) (AdvVP (AdvVP (AdvVP (UseV walk_V) now_Adv) already_Adv) (PrepNP in_Prep (DetCN thePl_Det (UseN ship_N))))	sie gehen jetzt schon in den Schiffen	sie laufen jetzt schon in den Schiffen
+PredVPS (DetCN thePl_Det (AdjCN (PositA yellow_A) (UseN woman_N))) (AdvVP (UseComp (CompAP (PositA red_A))) (PrepNP in_Prep (UsePron she_Pron)))	die gelben Frauen sind rot in ihr	die gelben Frauen sind rot in ihr
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA heavy_A)))	sie sind schwer	sie sind schwer
+PredVPS (DetCN aPl_Det (UseN woman_N)) (ComplV2 kill_V2 (DetCN aPl_Det (UseN dog_N)))	Frauen töten Hunde	Frauen töten Hunde
+PredVPS (UsePron she_Pron) (ComplV2 kill_V2 (UsePron she_Pron))	sie tötet sie	sie tötet sie
+PredVPS (UsePron she_Pron) (AdvVP (ComplV2 break_V2 (DetCN the_Det (UseN tree_N))) now_Adv)	sie zerschlägt den Baum jetzt	sie bricht den Baumen jetzt
+PredVPS (UsePron she_Pron) (ComplV2 eat_V2 (UsePron he_Pron))	sie isst ihn	sie isst ihn
+PredVPS (UsePron she_Pron) (ComplV2 buy_V2 (DetCN a_Det (UseN tree_N)))	sie kauft einen Baum	sie kauft einen Baumen
+PredVPS (DetCN thePl_Det (UseN cow_N)) (AdvVP (AdvVP (ComplV2 buy_V2 (UsePron she_Pron)) already_Adv) already_Adv)	die Kühe kaufen sie schon schon	die Kühe kaufen sie schon schon
+PredVPS (UsePron he_Pron) (AdvVP (AdvVP (ComplV2 buy_V2 (UsePron he_Pron)) (PrepNP in_Prep (UsePron he_Pron))) now_Adv)	er kauft ihn in ihm jetzt	er kauft ihn in ihm jetzt
+PredVPS (DetCN aPl_Det (AdjCN (PositA red_A) (AdjCN (PositA white_A) (UseN fire_N)))) (UseComp (CompAP (PositA red_A)))	rote weiße Feuer sind rot	roten weißen Feuer sind rot
+PredVPS (DetCN a_Det (UseN fire_N)) (UseV live_V)	ein Feuer lebt	ein Feuer lebt
+PredVPS (UsePron he_Pron) (ComplV2 drink_V2 (DetCN a_Det (AdjCN (PositA cold_A) (UseN language_N))))	er trinkt eine kalte Sprache	er trinkt eine kalte Sprache
+PredVPS (DetCN aPl_Det (AdjCN (PositA heavy_A) (AdjCN (PositA black_A) (UseN computer_N)))) (UseComp (CompAP (PositA dirty_A)))	schwere schwarze Rechner sind schmutzig	schweren schwarzen Computer sind dreckig
+PredVPS (DetCN a_Det (AdjCN (PositA bad_A) (UseN milk_N))) (ComplV2 love_V2 (UsePron she_Pron))	eine schlechte Milch liebt sie	eine schlechte Milch liebt sie
+PredVPS (DetCN a_Det (UseN girl_N)) (AdvVP (UseV play_V) now_Adv)	ein Mädchen spielt jetzt	ein Mädchen spielt jetzt
+PredVPS (DetCN a_Det (UseN fish_N)) (AdvVP (ComplV2 buy_V2 (DetCN the_Det (UseN flower_N))) already_Adv)	ein Fisch kauft die Blume schon	ein Fisch kauft die Blume schon
+PredVPS (DetCN aPl_Det (UseN train_N)) (ComplV2 see_V2 (DetCN thePl_Det (AdjCN (PositA new_A) (UseN milk_N))))	Züge sehen die neuen Milche	Züge sehen die neuen
+PredVPS (DetCN aPl_Det (UseN flower_N)) (UseComp (CompAP (PositA clean_A)))	Blumen sind rein	Blumen sind sauber
+PredVPS (DetCN aPl_Det (UseN horse_N)) (UseComp (CompAP (PositA small_A)))	Pferde sind klein	Pferde sind klein
+PredVPS (UsePron they_Pron) (AdvVP (UseComp (CompAP (PositA dirty_A))) already_Adv)	sie sind schmutzig schon	sie sind dreckig schon
+PredVPS (DetCN a_Det (AdjCN (PositA hot_A) (AdjCN (PositA warm_A) (UseN train_N)))) (AdvVP (UseV live_V) now_Adv)	ein heißer warmer Zug lebt jetzt	ein heiße warme Zug lebt jetzt
+PredVPS (UsePron he_Pron) (ComplV2 eat_V2 (UsePron he_Pron))	er isst ihn	er isst ihn
+PredVPS (DetCN the_Det (AdjCN (PositA black_A) (AdjCN (PositA good_A) (UseN cat_N)))) (UseComp (CompAP (PositA young_A)))	die schwarze gute Katze ist jung	die schwarze gute Katze ist jung
+PredVPS (DetCN thePl_Det (UseN tree_N)) (UseComp (CompAP (PositA good_A)))	die Bäume sind gut	die Bäume sind gut
+PredVPS (UsePron he_Pron) (UseV live_V)	er lebt	er lebt
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA dirty_A)))	sie ist schmutzig	sie ist dreckig
+PredVPS (UsePron he_Pron) (ComplV2 kill_V2 (UsePron they_Pron))	er tötet sie	er tötet sie
+PredVPS (DetCN a_Det (UseN woman_N)) (UseComp (CompAP (PositA young_A)))	eine Frau ist jung	eine Frau ist jung
+PredVPS (UsePron she_Pron) (ComplV2 eat_V2 (DetCN a_Det (AdjCN (PositA clever_A) (UseN child_N))))	sie isst ein kluges Kind	sie isst ein schlaue Kind
+PredVPS (UsePron he_Pron) (AdvVP (UseV go_V) (PrepNP in_Prep (DetCN a_Det (UseN music_N))))	er geht in einer Musik	er geht in einer Musik
+PredVPS (DetCN a_Det (UseN bird_N)) (UseV play_V)	ein Vogel spielt	ein Vogel spielt
+PredVPS (DetCN thePl_Det (UseN boy_N)) (UseV walk_V)	die Jungen gehen	die Jungen laufen
+PredVPS (UsePron she_Pron) (AdvVP (UseV walk_V) already_Adv)	sie geht schon	sie läuft schon
+PredVPS (UsePron she_Pron) (UseV live_V)	sie lebt	sie lebt
+PredVPS (UsePron he_Pron) (UseV swim_V)	er schwimmt	er schwimmt
+PredVPS (DetCN the_Det (UseN milk_N)) (AdvVP (UseComp (CompAP (PositA old_A))) now_Adv)	die Milch ist alt jetzt	die Milch ist alt jetzt
+PredVPS (UsePron she_Pron) (ComplV2 kill_V2 (DetCN aPl_Det (UseN train_N)))	sie tötet Züge	sie tötet Züge
+PredVPS (UsePron he_Pron) (AdvVP (ComplV2 find_V2 (DetCN thePl_Det (UseN music_N))) now_Adv)	er findet die Musiken jetzt	er findet die Musiken jetzt
+PredVPS (UsePron he_Pron) (AdvVP (UseComp (CompAP (PositA warm_A))) already_Adv)	er ist warm schon	er ist warm schon
+PredVPS (DetCN a_Det (AdjCN (PositA black_A) (UseN horse_N))) (UseComp (CompAP (PositA white_A)))	ein schwarzes Pferd ist weiß	ein schwarze Pferd ist weiß
+PredVPS (UsePron he_Pron) (UseV go_V)	er geht	er geht
+PredVPS (DetCN a_Det (UseN girl_N)) (UseV come_V)	ein Mädchen kommt	ein Mädchen kommt
+PredVPS (UsePron they_Pron) (UseV run_V)	sie laufen	sie rennen
+PredVPS (DetCN the_Det (AdjCN (PositA warm_A) (AdjCN (PositA young_A) (UseN boat_N)))) (UseV play_V)	das warme junge Boot spielt	das warme junge Boot spielt
+PredVPS (DetCN a_Det (AdjCN (PositA yellow_A) (AdjCN (PositA blue_A) (UseN baby_N)))) (UseComp (CompAP (PositA new_A)))	ein gelbes blaues Baby ist neu	ein gelbe blaue Baby ist neu
+PredVPS (UsePron she_Pron) (UseV travel_V)	sie reist	sie reist
+PredVPS (UsePron she_Pron) (UseV swim_V)	sie schwimmt	sie schwimmt
+PredVPS (DetCN the_Det (AdjCN (PositA old_A) (AdjCN (PositA good_A) (UseN apple_N)))) (UseComp (CompAP (PositA heavy_A)))	der alte gute Apfel ist schwer	der alte gute Apfel ist schwer
+PredVPS (UsePron they_Pron) (AdvVP (AdvVP (UseV come_V) already_Adv) (PrepNP on_Prep (UsePron she_Pron)))	sie kommen schon auf ihr	sie kommen schon auf ihr
+PredVPS (UsePron they_Pron) (ComplV2 read_V2 (DetCN a_Det (AdjCN (PositA ready_A) (UseN milk_N))))	sie lesen eine fertige Milch	sie lesen eine bereite Milch
+PredVPS (UsePron she_Pron) (AdvVP (UseComp (CompAP (PositA dirty_A))) already_Adv)	sie ist schmutzig schon	sie ist dreckig schon
+PredVPS (DetCN the_Det (UseN animal_N)) (UseV play_V)	das Tier spielt	das Tier spielt
+PredVPS (UsePron he_Pron) (AdvVP (UseComp (CompAP (PositA clean_A))) already_Adv)	er ist rein schon	er ist sauber schon
+PredVPS (DetCN a_Det (AdjCN (PositA white_A) (AdjCN (PositA bad_A) (UseN bread_N)))) (AdvVP (UseV swim_V) (PrepNP with_Prep (UsePron he_Pron)))	ein weißes schlechtes Brot schwimmt mit ihm	ein weiße schlechte Brot schwimmt mit ihm
+PredVPS (DetCN aPl_Det (AdjCN (PositA yellow_A) (UseN star_N))) (UseComp (CompAP (PositA warm_A)))	gelbe Sterne sind warm	gelben Sterne sind warm
+PredVPS (DetCN a_Det (AdjCN (PositA good_A) (AdjCN (PositA heavy_A) (UseN tree_N)))) (AdvVP (UseV come_V) already_Adv)	ein guter schwerer Baum kommt schon	ein gute schwere Baum kommt schon
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA cold_A)))	sie sind kalt	sie sind kalt
+PredVPS (DetCN the_Det (UseN bird_N)) (AdvVP (AdvVP (AdvVP (UseV swim_V) now_Adv) (PrepNP on_Prep (UsePron they_Pron))) (PrepNP on_Prep (DetCN thePl_Det (UseN horse_N))))	der Vogel schwimmt jetzt auf ihnen auf den Pferden	der Vogel schwimmt jetzt auf ihnen auf den Pferden
+PredVPS (DetCN a_Det (UseN man_N)) (UseComp (CompAP (PositA new_A)))	ein Mann ist neu	ein Mann ist neu
+PredVPS (DetCN a_Det (AdjCN (PositA old_A) (UseN house_N))) (AdvVP (AdvVP (UseV come_V) now_Adv) (PrepNP in_Prep (DetCN thePl_Det (UseN water_N))))	ein altes Haus kommt jetzt in den Wassern	ein alte Haus kommt jetzt in den Wassern
+PredVPS (DetCN thePl_Det (UseN grammar_N)) (UseV run_V)	die Grammatiken laufen	die Grammatiken rennen
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA young_A)))	sie sind jung	sie sind jung
+PredVPS (DetCN the_Det (AdjCN (PositA big_A) (UseN bike_N))) (ComplV2 understand_V2 (DetCN the_Det (AdjCN (PositA white_A) (UseN child_N))))	das große Fahrrad versteht das weiße Kind	das große Fahrrad versteht das weiße Kind
+PredVPS (UsePron he_Pron) (UseV play_V)	er spielt	er spielt
+PredVPS (UsePron she_Pron) (AdvVP (ComplV2 buy_V2 (UsePron he_Pron)) already_Adv)	sie kauft ihn schon	sie kauft ihn schon
+PredVPS (DetCN the_Det (UseN wine_N)) (UseV jump_V)	der Wein springt	der Wein springt
+PredVPS (DetCN the_Det (UseN grammar_N)) (UseV play_V)	die Grammatik spielt	die Grammatik spielt
+PredVPS (UsePron they_Pron) (ComplV2 eat_V2 (UsePron she_Pron))	sie essen sie	sie essen sie
+PredVPS (DetCN thePl_Det (UseN child_N)) (UseV go_V)	die Kinder gehen	die Kinder gehen
+PredVPS (DetCN thePl_Det (UseN boy_N)) (UseV play_V)	die Jungen spielen	die Jungen spielen
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA clean_A)))	sie ist rein	sie ist sauber
+PredVPS (UsePron she_Pron) (ComplV2 love_V2 (UsePron he_Pron))	sie liebt ihn	sie liebt ihn
+PredVPS (DetCN the_Det (AdjCN (PositA warm_A) (AdjCN (PositA clever_A) (UseN fire_N)))) (UseV sleep_V)	das warme kluge Feuer schläft	das warme schlaue Feuer schläft
+PredVPS (DetCN thePl_Det (AdjCN (PositA green_A) (UseN apple_N))) (ComplV2 buy_V2 (UsePron they_Pron))	die grünen Äpfel kaufen sie	die grünen Äpfel kaufen sie
+PredVPS (DetCN the_Det (AdjCN (PositA white_A) (UseN language_N))) (UseV walk_V)	die weiße Sprache geht	die weiße Sprache läuft
+PredVPS (UsePron she_Pron) (UseV sleep_V)	sie schläft	sie schläft
+PredVPS (DetCN the_Det (AdjCN (PositA hot_A) (UseN language_N))) (AdvVP (AdvVP (AdvVP (UseV go_V) already_Adv) (PrepNP in_Prep (UsePron they_Pron))) already_Adv)	die heiße Sprache geht schon in ihnen schon	die heiße Sprache geht schon in ihnen schon
+PredVPS (UsePron they_Pron) (ComplV2 love_V2 (UsePron she_Pron))	sie lieben sie	sie lieben sie
+PredVPS (DetCN thePl_Det (UseN tree_N)) (UseComp (CompAP (PositA old_A)))	die Bäume sind alt	die Bäume sind alt
+PredVPS (UsePron they_Pron) (AdvVP (ComplV2 kill_V2 (UsePron he_Pron)) (PrepNP on_Prep (DetCN aPl_Det (UseN boy_N))))	sie töten ihn auf Jungen	sie töten ihn auf Jungen
+PredVPS (DetCN aPl_Det (UseN cloud_N)) (AdvVP (AdvVP (ComplV2 see_V2 (UsePron they_Pron)) already_Adv) already_Adv)	Wolken sehen sie schon schon	Wolken sehen sie schon schon
+PredVPS (DetCN thePl_Det (AdjCN (PositA bad_A) (AdjCN (PositA clean_A) (UseN fish_N)))) (UseV run_V)	die schlechten reinen Fische laufen	die schlechten sauberen Fische rennen
+PredVPS (UsePron she_Pron) (UseV come_V)	sie kommt	sie kommt
+PredVPS (UsePron he_Pron) (ComplV2 break_V2 (DetCN thePl_Det (UseN man_N)))	er zerschlägt die Männer	er bricht die Männer
+PredVPS (DetCN aPl_Det (AdjCN (PositA cold_A) (AdjCN (PositA green_A) (UseN water_N)))) (ComplV2 understand_V2 (UsePron he_Pron))	kalte grüne Wasser verstehen ihn	kalten grünen Wasser verstehen ihn
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA new_A)))	sie sind neu	sie sind neu
+PredVPS (UsePron he_Pron) (ComplV2 eat_V2 (DetCN a_Det (AdjCN (PositA young_A) (UseN woman_N))))	er isst eine junge Frau	er isst eine junge Frau
+PredVPS (DetCN thePl_Det (UseN man_N)) (UseV play_V)	die Männer spielen	die Männer spielen
+PredVPS (DetCN the_Det (UseN man_N)) (ComplV2 read_V2 (UsePron he_Pron))	der Mann liest ihn	der Mann liest ihn
+PredVPS (UsePron she_Pron) (UseV live_V)	sie lebt	sie lebt
+PredVPS (DetCN aPl_Det (AdjCN (PositA yellow_A) (UseN friend_N))) (UseComp (CompAP (PositA red_A)))	gelbe Freunde sind rot	gelben Freunde sind rot
+PredVPS (DetCN aPl_Det (AdjCN (PositA yellow_A) (AdjCN (PositA clean_A) (UseN horse_N)))) (ComplV2 read_V2 (DetCN thePl_Det (UseN boy_N)))	gelbe reine Pferde lesen die Jungen	gelben sauberen Pferde lesen die Jungen
+PredVPS (DetCN a_Det (UseN train_N)) (AdvVP (UseComp (CompAP (PositA white_A))) (PrepNP with_Prep (DetCN the_Det (UseN flower_N))))	ein Zug ist weiß mit der Blume	ein Zug ist weiß mit der Blume
+PredVPS (DetCN thePl_Det (UseN milk_N)) (UseComp (CompAP (PositA hot_A)))	die Milche sind heiß	die sind heiß
+PredVPS (DetCN thePl_Det (AdjCN (PositA warm_A) (AdjCN (PositA heavy_A) (UseN apple_N)))) (UseV jump_V)	die warmen schweren Äpfel springen	die warmen schweren Äpfel springen
+PredVPS (UsePron he_Pron) (ComplV2 wait_V2 (UsePron she_Pron))	er wartet auf sie	er wartet auf sie
+PredVPS (DetCN thePl_Det (AdjCN (PositA hot_A) (UseN bread_N))) (AdvVP (ComplV2 wait_V2 (UsePron he_Pron)) already_Adv)	die heißen Brote warten auf ihn schon	die heißen Brote warten auf ihn schon
+PredVPS (DetCN thePl_Det (UseN music_N)) (UseV walk_V)	die Musiken gehen	die Musiken laufen
+PredVPS (DetCN aPl_Det (UseN flower_N)) (UseV sleep_V)	Blumen schlafen	Blumen schlafen
+PredVPS (DetCN thePl_Det (UseN blood_N)) (AdvVP (ComplV2 wait_V2 (DetCN a_Det (UseN boy_N))) (PrepNP on_Prep (DetCN the_Det (UseN boy_N))))	die Blute warten auf einen Jungen auf dem Jungen	die Blute warten auf einen Jungeen auf dem Jungeen
+PredVPS (DetCN aPl_Det (UseN water_N)) (UseComp (CompAP (PositA blue_A)))	Wasser sind blau	Wasser sind blau
+PredVPS (UsePron they_Pron) (AdvVP (AdvVP (UseV travel_V) now_Adv) (PrepNP on_Prep (DetCN aPl_Det (UseN girl_N))))	sie reisen jetzt auf Mädchen	sie reisen jetzt auf Mädchen
+PredVPS (DetCN a_Det (UseN animal_N)) (UseV jump_V)	ein Tier springt	ein Tier springt
+PredVPS (UsePron they_Pron) (ComplV2 break_V2 (DetCN a_Det (UseN fish_N)))	sie zerschlagen einen Fisch	sie brechen einen Fischen
+PredVPS (UsePron he_Pron) (ComplV2 find_V2 (UsePron he_Pron))	er findet ihn	er findet ihn
+PredVPS (DetCN the_Det (AdjCN (PositA clever_A) (AdjCN (PositA red_A) (UseN star_N)))) (ComplV2 wait_V2 (DetCN thePl_Det (UseN fish_N)))	der kluge rote Stern wartet auf die Fische	der schlaue rote Stern wartet auf die Fische
+PredVPS (DetCN aPl_Det (UseN boy_N)) (AdvVP (UseComp (CompAP (PositA small_A))) already_Adv)	Jungen sind klein schon	Jungen sind klein schon
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA white_A)))	er ist weiß	er ist weiß
+PredVPS (DetCN a_Det (UseN city_N)) (AdvVP (UseComp (CompAP (PositA hot_A))) now_Adv)	eine Stadt ist heiß jetzt	eine Stadt ist heiß jetzt
+PredVPS (DetCN the_Det (UseN fish_N)) (ComplV2 teach_V2 (UsePron she_Pron))	der Fisch unterrichtet sie	der Fisch unterrichtet sie
+PredVPS (DetCN aPl_Det (UseN ship_N)) (AdvVP (UseV jump_V) already_Adv)	Schiffe springen schon	Schiffe springen schon
+PredVPS (DetCN the_Det (AdjCN (PositA dirty_A) (AdjCN (PositA blue_A) (UseN boy_N)))) (ComplV2 read_V2 (DetCN a_Det (UseN friend_N)))	der schmutzige blaue Junge liest einen Freund	der dreckige blaue Junge liest einen Freunden
+PredVPS (DetCN a_Det (UseN house_N)) (ComplV2 understand_V2 (DetCN thePl_Det (AdjCN (PositA clever_A) (UseN water_N))))	ein Haus versteht die klugen Wasser	ein Haus versteht die schlauen Wasser
+PredVPS (UsePron she_Pron) (ComplV2 understand_V2 (DetCN the_Det (AdjCN (PositA dirty_A) (UseN computer_N))))	sie versteht den schmutzigen Rechner	sie versteht den dreckigen Computeren
+PredVPS (DetCN the_Det (AdjCN (PositA clean_A) (AdjCN (PositA green_A) (UseN cow_N)))) (ComplV2 kill_V2 (UsePron he_Pron))	die reine grüne Kuh tötet ihn	die saubere grüne Kuh tötet ihn
+PredVPS (UsePron she_Pron) (ComplV2 wait_V2 (UsePron they_Pron))	sie wartet auf sie	sie wartet auf sie
+PredVPS (DetCN thePl_Det (UseN milk_N)) (UseV play_V)	die Milche spielen	die spielen
+PredVPS (UsePron he_Pron) (ComplV2 find_V2 (DetCN a_Det (AdjCN (PositA yellow_A) (UseN horse_N))))	er findet ein gelbes Pferd	er findet ein gelbe Pferd
+PredVPS (UsePron he_Pron) (AdvVP (ComplV2 read_V2 (DetCN the_Det (UseN bike_N))) now_Adv)	er liest das Fahrrad jetzt	er liest das Fahrrad jetzt
+PredVPS (DetCN a_Det (UseN house_N)) (ComplV2 understand_V2 (UsePron she_Pron))	ein Haus versteht sie	ein Haus versteht sie
+PredVPS (UsePron they_Pron) (AdvVP (AdvVP (AdvVP (UseV come_V) already_Adv) now_Adv) already_Adv)	sie kommen schon jetzt schon	sie kommen schon jetzt schon
+PredVPS (DetCN a_Det (UseN wine_N)) (UseComp (CompAP (PositA new_A)))	ein Wein ist neu	ein Wein ist neu
+PredVPS (DetCN aPl_Det (AdjCN (PositA yellow_A) (UseN man_N))) (UseComp (CompAP (PositA clever_A)))	gelbe Männer sind klug	gelben Männer sind schlau
+PredVPS (UsePron they_Pron) (UseV go_V)	sie gehen	sie gehen
+PredVPS (UsePron he_Pron) (ComplV2 kill_V2 (DetCN a_Det (AdjCN (PositA blue_A) (UseN bread_N))))	er tötet ein blaues Brot	er tötet ein blaue Brot
+PredVPS (UsePron they_Pron) (AdvVP (UseV walk_V) already_Adv)	sie gehen schon	sie laufen schon
+PredVPS (DetCN a_Det (UseN child_N)) (UseV play_V)	ein Kind spielt	ein Kind spielt
+PredVPS (DetCN the_Det (UseN bread_N)) (ComplV2 understand_V2 (DetCN thePl_Det (AdjCN (PositA black_A) (UseN man_N))))	das Brot versteht die schwarzen Männer	das Brot versteht die schwarzen Männer
+PredVPS (DetCN a_Det (AdjCN (PositA white_A) (UseN cloud_N))) (ComplV2 understand_V2 (UsePron they_Pron))	eine weiße Wolke versteht sie	eine weiße Wolke versteht sie
+PredVPS (DetCN a_Det (AdjCN (PositA clever_A) (AdjCN (PositA black_A) (UseN book_N)))) (UseComp (CompAP (PositA new_A)))	ein kluges schwarzes Buch ist neu	ein schlaue schwarze Buch ist neu
+PredVPS (UsePron they_Pron) (AdvVP (AdvVP (UseV walk_V) already_Adv) (PrepNP on_Prep (UsePron she_Pron)))	sie gehen schon auf ihr	sie laufen schon auf ihr
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA good_A)))	sie ist gut	sie ist gut
+PredVPS (DetCN aPl_Det (UseN music_N)) (UseComp (CompAP (PositA red_A)))	Musiken sind rot	Musiken sind rot
+PredVPS (UsePron he_Pron) (ComplV2 find_V2 (UsePron he_Pron))	er findet ihn	er findet ihn
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA warm_A)))	sie ist warm	sie ist warm
+PredVPS (UsePron they_Pron) (ComplV2 buy_V2 (UsePron he_Pron))	sie kaufen ihn	sie kaufen ihn
+PredVPS (UsePron he_Pron) (AdvVP (AdvVP (ComplV2 see_V2 (UsePron he_Pron)) now_Adv) (PrepNP on_Prep (DetCN the_Det (UseN baby_N))))	er sieht ihn jetzt auf dem Baby	er sieht ihn jetzt auf dem Baby
+PredVPS (DetCN thePl_Det (UseN fish_N)) (UseComp (CompAP (PositA red_A)))	die Fische sind rot	die Fische sind rot
+PredVPS (DetCN a_Det (UseN bird_N)) (ComplV2 wait_V2 (DetCN thePl_Det (UseN wine_N)))	ein Vogel wartet auf die Weine	ein Vogel wartet auf die Weine
+PredVPS (DetCN the_Det (UseN music_N)) (AdvVP (UseComp (CompAP (PositA red_A))) now_Adv)	die Musik ist rot jetzt	die Musik ist rot jetzt
+PredVPS (DetCN the_Det (AdjCN (PositA dirty_A) (UseN dog_N))) (ComplV2 understand_V2 (UsePron she_Pron))	der schmutzige Hund versteht sie	der dreckige Hund versteht sie
+PredVPS (UsePron she_Pron) (UseV jump_V)	sie springt	sie springt
+PredVPS (UsePron he_Pron) (ComplV2 teach_V2 (DetCN aPl_Det (AdjCN (PositA bad_A) (UseN beer_N))))	er unterrichtet schlechte Biere	er unterrichtet schlechten Biere
+PredVPS (DetCN a_Det (AdjCN (PositA bad_A) (UseN water_N))) (AdvVP (UseV jump_V) already_Adv)	ein schlechtes Wasser springt schon	ein schlechte Wasser springt schon
+PredVPS (UsePron he_Pron) (ComplV2 teach_V2 (UsePron they_Pron))	er unterrichtet sie	er unterrichtet sie
+PredVPS (UsePron she_Pron) (ComplV2 teach_V2 (UsePron he_Pron))	sie unterrichtet ihn	sie unterrichtet ihn
+PredVPS (UsePron they_Pron) (ComplV2 read_V2 (DetCN aPl_Det (AdjCN (PositA hot_A) (UseN dog_N))))	sie lesen heiße Hunde	sie lesen heißen Hunde
+PredVPS (DetCN the_Det (UseN house_N)) (ComplV2 wait_V2 (DetCN aPl_Det (AdjCN (PositA cold_A) (UseN sea_N))))	das Haus wartet auf kalte Meere	das Haus wartet auf kalten Meere
+PredVPS (UsePron they_Pron) (AdvVP (UseV play_V) now_Adv)	sie spielen jetzt	sie spielen jetzt
+PredVPS (DetCN the_Det (UseN car_N)) (AdvVP (UseV run_V) (PrepNP with_Prep (UsePron he_Pron)))	der Wagen läuft mit ihm	das Auto rennt mit ihm
+PredVPS (DetCN a_Det (UseN river_N)) (ComplV2 buy_V2 (DetCN the_Det (AdjCN (PositA blue_A) (UseN woman_N))))	ein Fluß kauft die blaue Frau	ein Fluss kauft die blaue Frau
+PredVPS (DetCN the_Det (AdjCN (PositA hot_A) (AdjCN (PositA big_A) (UseN man_N)))) (UseComp (CompAP (PositA hot_A)))	der heiße große Mann ist heiß	der heiße große Mann ist heiß
+PredVPS (UsePron he_Pron) (ComplV2 drink_V2 (UsePron she_Pron))	er trinkt sie	er trinkt sie
+PredVPS (DetCN the_Det (UseN ship_N)) (UseV jump_V)	das Schiff springt	das Schiff springt
+PredVPS (UsePron she_Pron) (UseV live_V)	sie lebt	sie lebt
+PredVPS (UsePron he_Pron) (AdvVP (UseV travel_V) now_Adv)	er reist jetzt	er reist jetzt
+PredVPS (UsePron they_Pron) (UseV swim_V)	sie schwimmen	sie schwimmen
+PredVPS (UsePron he_Pron) (UseV run_V)	er läuft	er rennt
+PredVPS (DetCN the_Det (UseN music_N)) (AdvVP (AdvVP (UseV live_V) already_Adv) already_Adv)	die Musik lebt schon schon	die Musik lebt schon schon
+PredVPS (UsePron she_Pron) (UseV walk_V)	sie geht	sie läuft
+PredVPS (UsePron she_Pron) (ComplV2 break_V2 (DetCN the_Det (UseN house_N)))	sie zerschlägt das Haus	sie bricht das Haus
+PredVPS (DetCN the_Det (UseN horse_N)) (AdvVP (UseV sleep_V) already_Adv)	das Pferd schläft schon	das Pferd schläft schon
+PredVPS (DetCN thePl_Det (UseN train_N)) (ComplV2 read_V2 (DetCN a_Det (AdjCN (PositA bad_A) (UseN milk_N))))	die Züge lesen eine schlechte Milch	die Züge lesen eine schlechte Milch
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA black_A)))	er ist schwarz	er ist schwarz
+PredVPS (DetCN aPl_Det (UseN ship_N)) (UseV run_V)	Schiffe laufen	Schiffe rennen
+PredVPS (DetCN aPl_Det (UseN house_N)) (AdvVP (UseV play_V) (PrepNP with_Prep (DetCN thePl_Det (UseN star_N))))	Häuser spielen mit den Sternen	Häuser spielen mit den Sterne
+PredVPS (DetCN aPl_Det (UseN bike_N)) (AdvVP (AdvVP (UseV travel_V) already_Adv) already_Adv)	Fahrräder reisen schon schon	Fahrräder reisen schon schon
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA heavy_A)))	sie ist schwer	sie ist schwer
+PredVPS (DetCN aPl_Det (AdjCN (PositA clever_A) (UseN beer_N))) (UseV play_V)	kluge Biere spielen	schlauen Biere spielen
+PredVPS (UsePron he_Pron) (ComplV2 read_V2 (UsePron they_Pron))	er liest sie	er liest sie
+PredVPS (UsePron they_Pron) (UseV travel_V)	sie reisen	sie reisen
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA clever_A)))	er ist klug	er ist schlau
+PredVPS (DetCN thePl_Det (AdjCN (PositA good_A) (AdjCN (PositA white_A) (UseN bread_N)))) (AdvVP (UseV live_V) now_Adv)	die guten weißen Brote leben jetzt	die guten weißen Brote leben jetzt
+PredVPS (DetCN aPl_Det (AdjCN (PositA yellow_A) (AdjCN (PositA blue_A) (UseN river_N)))) (UseV swim_V)	gelbe blaue Flüsse schwimmen	gelben blauen Flüsse schwimmen
+PredVPS (DetCN aPl_Det (AdjCN (PositA black_A) (UseN fire_N))) (ComplV2 wait_V2 (UsePron they_Pron))	schwarze Feuer warten auf sie	schwarzen Feuer warten auf sie
+PredVPS (DetCN thePl_Det (UseN bird_N)) (UseComp (CompAP (PositA heavy_A)))	die Vögel sind schwer	die Vögel sind schwer
+PredVPS (DetCN a_Det (UseN blood_N)) (AdvVP (UseComp (CompAP (PositA warm_A))) (PrepNP in_Prep (DetCN thePl_Det (UseN ship_N))))	ein Blut ist warm in den Schiffen	ein Blut ist warm in den Schiffen
+PredVPS (DetCN the_Det (UseN bread_N)) (ComplV2 find_V2 (DetCN a_Det (AdjCN (PositA warm_A) (UseN beer_N))))	das Brot findet ein warmes Bier	das Brot findet ein warme Bier
+PredVPS (DetCN the_Det (UseN girl_N)) (UseV go_V)	das Mädchen geht	das Mädchen geht
+PredVPS (UsePron they_Pron) (ComplV2 love_V2 (DetCN aPl_Det (UseN grammar_N)))	sie lieben Grammatiken	sie lieben Grammatiken
+PredVPS (DetCN the_Det (UseN apple_N)) (ComplV2 teach_V2 (UsePron he_Pron))	der Apfel unterrichtet ihn	der Apfel unterrichtet ihn
+PredVPS (DetCN a_Det (UseN friend_N)) (AdvVP (UseV play_V) already_Adv)	ein Freund spielt schon	ein Freund spielt schon
+PredVPS (UsePron they_Pron) (ComplV2 drink_V2 (DetCN a_Det (UseN boy_N)))	sie trinken einen Jungen	sie trinken einen Jungeen
+PredVPS (UsePron they_Pron) (ComplV2 love_V2 (DetCN a_Det (UseN fish_N)))	sie lieben einen Fisch	sie lieben einen Fischen
+PredVPS (UsePron they_Pron) (UseV travel_V)	sie reisen	sie reisen
+PredVPS (UsePron they_Pron) (ComplV2 buy_V2 (DetCN a_Det (UseN boat_N)))	sie kaufen ein Boot	sie kaufen ein Boot
+PredVPS (DetCN thePl_Det (UseN dog_N)) (ComplV2 break_V2 (DetCN a_Det (AdjCN (PositA warm_A) (UseN language_N))))	die Hunde zerschlagen eine warme Sprache	die Hunde brechen eine warme Sprache
+PredVPS (DetCN the_Det (UseN boy_N)) (ComplV2 eat_V2 (DetCN the_Det (UseN sea_N)))	der Junge isst das Meer	der Junge isst das Meer
+PredVPS (UsePron she_Pron) (ComplV2 find_V2 (UsePron he_Pron))	sie findet ihn	sie findet ihn
+PredVPS (DetCN a_Det (UseN animal_N)) (UseComp (CompAP (PositA clean_A)))	ein Tier ist rein	ein Tier ist sauber
+PredVPS (DetCN a_Det (UseN friend_N)) (AdvVP (ComplV2 understand_V2 (DetCN a_Det (UseN boy_N))) now_Adv)	ein Freund versteht einen Jungen jetzt	ein Freund versteht einen Jungeen jetzt
+PredVPS (UsePron she_Pron) (ComplV2 wait_V2 (DetCN aPl_Det (UseN cat_N)))	sie wartet auf Katzen	sie wartet auf Katzen
+PredVPS (UsePron he_Pron) (AdvVP (UseV jump_V) (PrepNP on_Prep (DetCN a_Det (UseN book_N))))	er springt auf einem Buch	er springt auf einem Buch
+PredVPS (DetCN aPl_Det (UseN car_N)) (ComplV2 eat_V2 (UsePron she_Pron))	Wagen essen sie	Autos essen sie
+PredVPS (DetCN a_Det (AdjCN (PositA white_A) (UseN fish_N))) (ComplV2 eat_V2 (UsePron he_Pron))	ein weißer Fisch isst ihn	ein weiße Fisch isst ihn
+PredVPS (DetCN the_Det (AdjCN (PositA cold_A) (AdjCN (PositA dirty_A) (UseN cow_N)))) (AdvVP (UseComp (CompAP (PositA good_A))) already_Adv)	die kalte schmutzige Kuh ist gut schon	die kalte dreckige Kuh ist gut schon
+PredVPS (UsePron they_Pron) (AdvVP (AdvVP (UseV sleep_V) already_Adv) now_Adv)	sie schlafen schon jetzt	sie schlafen schon jetzt
+PredVPS (DetCN thePl_Det (AdjCN (PositA old_A) (UseN fish_N))) (UseComp (CompAP (PositA small_A)))	die alten Fische sind klein	die alten Fische sind klein
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA clean_A)))	sie sind rein	sie sind sauber
+PredVPS (UsePron they_Pron) (AdvVP (AdvVP (UseV live_V) already_Adv) already_Adv)	sie leben schon schon	sie leben schon schon
+PredVPS (UsePron she_Pron) (ComplV2 understand_V2 (UsePron he_Pron))	sie versteht ihn	sie versteht ihn
+PredVPS (DetCN thePl_Det (AdjCN (PositA green_A) (AdjCN (PositA black_A) (UseN sea_N)))) (ComplV2 read_V2 (DetCN aPl_Det (UseN animal_N)))	die grünen schwarzen Meere lesen Tiere	die grünen schwarzen Meere lesen Tiere
+PredVPS (DetCN the_Det (AdjCN (PositA white_A) (UseN flower_N))) (UseV swim_V)	die weiße Blume schwimmt	die weiße Blume schwimmt
+PredVPS (DetCN thePl_Det (AdjCN (PositA clean_A) (UseN boy_N))) (UseV walk_V)	die reinen Jungen gehen	die sauberen Jungen laufen
+PredVPS (DetCN thePl_Det (AdjCN (PositA cold_A) (UseN cloud_N))) (UseComp (CompAP (PositA hot_A)))	die kalten Wolken sind heiß	die kalten Wolken sind heiß
+PredVPS (DetCN the_Det (AdjCN (PositA blue_A) (AdjCN (PositA warm_A) (UseN music_N)))) (UseComp (CompAP (PositA young_A)))	die blaue warme Musik ist jung	die blaue warme Musik ist jung
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA clean_A)))	sie sind rein	sie sind sauber
+PredVPS (UsePron she_Pron) (AdvVP (AdvVP (UseV jump_V) already_Adv) (PrepNP on_Prep (DetCN the_Det (UseN boat_N))))	sie springt schon auf dem Boot	sie springt schon auf dem Boot
+PredVPS (DetCN aPl_Det (UseN horse_N)) (UseComp (CompAP (PositA clean_A)))	Pferde sind rein	Pferde sind sauber
+PredVPS (UsePron he_Pron) (ComplV2 teach_V2 (UsePron they_Pron))	er unterrichtet sie	er unterrichtet sie
+PredVPS (UsePron they_Pron) (AdvVP (UseComp (CompAP (PositA hot_A))) now_Adv)	sie sind heiß jetzt	sie sind heiß jetzt
+PredVPS (UsePron he_Pron) (AdvVP (AdvVP (ComplV2 love_V2 (UsePron he_Pron)) already_Adv) now_Adv)	er liebt ihn schon jetzt	er liebt ihn schon jetzt
+PredVPS (DetCN thePl_Det (UseN cloud_N)) (AdvVP (UseComp (CompAP (PositA big_A))) (PrepNP in_Prep (UsePron he_Pron)))	die Wolken sind groß in ihm	die Wolken sind groß in ihm
+PredVPS (DetCN thePl_Det (UseN fish_N)) (UseComp (CompAP (PositA hot_A)))	die Fische sind heiß	die Fische sind heiß
+PredVPS (UsePron they_Pron) (AdvVP (AdvVP (AdvVP (UseV come_V) already_Adv) already_Adv) (PrepNP in_Prep (DetCN a_Det (UseN horse_N))))	sie kommen schon schon in einem Pferd	sie kommen schon schon in einem Pferd
+PredVPS (DetCN aPl_Det (AdjCN (PositA yellow_A) (AdjCN (PositA clean_A) (UseN fire_N)))) (ComplV2 buy_V2 (DetCN aPl_Det (AdjCN (PositA blue_A) (UseN flower_N))))	gelbe reine Feuer kaufen blaue Blumen	gelben sauberen Feuer kaufen blauen Blumen
+PredVPS (UsePron he_Pron) (UseV run_V)	er läuft	er rennt
+PredVPS (UsePron he_Pron) (UseV run_V)	er läuft	er rennt
+PredVPS (UsePron she_Pron) (ComplV2 wait_V2 (UsePron they_Pron))	sie wartet auf sie	sie wartet auf sie
+PredVPS (UsePron he_Pron) (UseV jump_V)	er springt	er springt
+PredVPS (UsePron she_Pron) (ComplV2 kill_V2 (DetCN aPl_Det (UseN wine_N)))	sie tötet Weine	sie tötet Weine
+PredVPS (DetCN thePl_Det (AdjCN (PositA old_A) (UseN blood_N))) (UseComp (CompAP (PositA young_A)))	die alten Blute sind jung	die alten Blute sind jung
+PredVPS (UsePron he_Pron) (ComplV2 love_V2 (UsePron she_Pron))	er liebt sie	er liebt sie
+PredVPS (DetCN a_Det (UseN dog_N)) (AdvVP (AdvVP (AdvVP (UseV jump_V) now_Adv) (PrepNP with_Prep (UsePron he_Pron))) already_Adv)	ein Hund springt jetzt mit ihm schon	ein Hund springt jetzt mit ihm schon
+PredVPS (UsePron they_Pron) (UseV jump_V)	sie springen	sie springen
+PredVPS (UsePron they_Pron) (AdvVP (ComplV2 drink_V2 (DetCN thePl_Det (UseN tree_N))) (PrepNP in_Prep (DetCN the_Det (UseN woman_N))))	sie trinken die Bäume in der Frau	sie trinken die Bäume in der Frau
+PredVPS (UsePron she_Pron) (AdvVP (ComplV2 break_V2 (DetCN thePl_Det (UseN dog_N))) now_Adv)	sie zerschlägt die Hunde jetzt	sie bricht die Hunde jetzt
+PredVPS (DetCN the_Det (UseN cloud_N)) (UseV play_V)	die Wolke spielt	die Wolke spielt
+PredVPS (DetCN the_Det (UseN woman_N)) (AdvVP (UseComp (CompAP (PositA clean_A))) now_Adv)	die Frau ist rein jetzt	die Frau ist sauber jetzt
+PredVPS (DetCN thePl_Det (UseN cloud_N)) (ComplV2 understand_V2 (UsePron they_Pron))	die Wolken verstehen sie	die Wolken verstehen sie
+PredVPS (DetCN a_Det (AdjCN (PositA bad_A) (AdjCN (PositA cold_A) (UseN book_N)))) (AdvVP (UseV run_V) already_Adv)	ein schlechtes kaltes Buch läuft schon	ein schlechte kalte Buch rennt schon
+PredVPS (UsePron they_Pron) (ComplV2 break_V2 (DetCN a_Det (UseN woman_N)))	sie zerschlagen eine Frau	sie brechen eine Frau
+PredVPS (DetCN thePl_Det (UseN fish_N)) (UseComp (CompAP (PositA clean_A)))	die Fische sind rein	die Fische sind sauber
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA red_A)))	sie ist rot	sie ist rot
+PredVPS (UsePron he_Pron) (ComplV2 break_V2 (DetCN the_Det (AdjCN (PositA clean_A) (UseN ship_N))))	er zerschlägt das reine Schiff	er bricht das saubere Schiff
+PredVPS (DetCN the_Det (AdjCN (PositA clever_A) (UseN cat_N))) (ComplV2 understand_V2 (DetCN thePl_Det (UseN city_N)))	die kluge Katze versteht die Städte	die schlaue Katze versteht die Städte
+PredVPS (DetCN a_Det (AdjCN (PositA young_A) (AdjCN (PositA hot_A) (UseN dog_N)))) (ComplV2 love_V2 (UsePron she_Pron))	ein junger heißer Hund liebt sie	ein junge heiße Hund liebt sie
+PredVPS (DetCN the_Det (AdjCN (PositA black_A) (UseN cow_N))) (AdvVP (UseComp (CompAP (PositA clean_A))) already_Adv)	die schwarze Kuh ist rein schon	die schwarze Kuh ist sauber schon
+PredVPS (UsePron she_Pron) (ComplV2 kill_V2 (DetCN the_Det (UseN car_N)))	sie tötet den Wagen	sie tötet das Auto
+PredVPS (DetCN the_Det (AdjCN (PositA dirty_A) (UseN animal_N))) (AdvVP (AdvVP (UseV come_V) already_Adv) already_Adv)	das schmutzige Tier kommt schon schon	das dreckige Tier kommt schon schon
+PredVPS (DetCN thePl_Det (UseN milk_N)) (ComplV2 love_V2 (UsePron they_Pron))	die Milche lieben sie	die lieben sie
+PredVPS (UsePron he_Pron) (ComplV2 drink_V2 (DetCN a_Det (AdjCN (PositA cold_A) (UseN bike_N))))	er trinkt ein kaltes Fahrrad	er trinkt ein kalte Fahrrad
+PredVPS (UsePron he_Pron) (ComplV2 break_V2 (DetCN a_Det (AdjCN (PositA big_A) (UseN baby_N))))	er zerschlägt ein großes Baby	er bricht ein große Baby
+PredVPS (DetCN a_Det (AdjCN (PositA heavy_A) (UseN wine_N))) (ComplV2 understand_V2 (DetCN aPl_Det (UseN milk_N)))	ein schwerer Wein versteht Milche	ein schwere Wein versteht
+PredVPS (DetCN the_Det (AdjCN (PositA good_A) (AdjCN (PositA white_A) (UseN grammar_N)))) (UseComp (CompAP (PositA black_A)))	die gute weiße Grammatik ist schwarz	die gute weiße Grammatik ist schwarz
+PredVPS (UsePron he_Pron) (ComplV2 wait_V2 (UsePron they_Pron))	er wartet auf sie	er wartet auf sie
+PredVPS (DetCN aPl_Det (AdjCN (PositA cold_A) (AdjCN (PositA cold_A) (UseN wine_N)))) (UseV walk_V)	kalte kalte Weine gehen	kalten kalten Weine laufen
+PredVPS (DetCN aPl_Det (UseN grammar_N)) (AdvVP (ComplV2 teach_V2 (DetCN aPl_Det (UseN woman_N))) now_Adv)	Grammatiken unterrichten Frauen jetzt	Grammatiken unterrichten Frauen jetzt
+PredVPS (DetCN the_Det (AdjCN (PositA new_A) (AdjCN (PositA blue_A) (UseN car_N)))) (UseComp (CompAP (PositA heavy_A)))	der neue blaue Wagen ist schwer	das neue blaue Auto ist schwer
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA old_A)))	sie ist alt	sie ist alt
+PredVPS (UsePron they_Pron) (UseV play_V)	sie spielen	sie spielen
+PredVPS (DetCN a_Det (AdjCN (PositA hot_A) (UseN cloud_N))) (UseV play_V)	eine heiße Wolke spielt	eine heiße Wolke spielt
+PredVPS (UsePron he_Pron) (ComplV2 buy_V2 (UsePron he_Pron))	er kauft ihn	er kauft ihn
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA blue_A)))	sie ist blau	sie ist blau
+PredVPS (DetCN aPl_Det (UseN grammar_N)) (UseV live_V)	Grammatiken leben	Grammatiken leben
+PredVPS (DetCN a_Det (AdjCN (PositA small_A) (UseN milk_N))) (UseComp (CompAP (PositA clever_A)))	eine kleine Milch ist klug	eine kleine Milch ist schlau
+PredVPS (UsePron he_Pron) (UseV sleep_V)	er schläft	er schläft
+PredVPS (DetCN a_Det (UseN bird_N)) (ComplV2 find_V2 (DetCN the_Det (AdjCN (PositA hot_A) (UseN fish_N))))	ein Vogel findet den heißen Fisch	ein Vogel findet den heißen Fischen
+PredVPS (DetCN thePl_Det (AdjCN (PositA white_A) (AdjCN (PositA warm_A) (UseN city_N)))) (ComplV2 teach_V2 (UsePron she_Pron))	die weißen warmen Städte unterrichten sie	die weißen warmen Städte unterrichten sie
+PredVPS (UsePron he_Pron) (UseV play_V)	er spielt	er spielt
+PredVPS (UsePron they_Pron) (UseV travel_V)	sie reisen	sie reisen
+PredVPS (DetCN the_Det (UseN horse_N)) (UseComp (CompAP (PositA red_A)))	das Pferd ist rot	das Pferd ist rot
+PredVPS (DetCN the_Det (UseN ship_N)) (ComplV2 break_V2 (UsePron she_Pron))	das Schiff zerschlägt sie	das Schiff bricht sie
+PredVPS (DetCN a_Det (AdjCN (PositA red_A) (AdjCN (PositA yellow_A) (UseN computer_N)))) (AdvVP (AdvVP (ComplV2 wait_V2 (UsePron he_Pron)) now_Adv) now_Adv)	ein roter gelber Rechner wartet auf ihn jetzt jetzt	ein rote gelbe Computer wartet auf ihn jetzt jetzt
+PredVPS (UsePron he_Pron) (AdvVP (UseV walk_V) already_Adv)	er geht schon	er läuft schon
+PredVPS (DetCN aPl_Det (AdjCN (PositA big_A) (AdjCN (PositA cold_A) (UseN city_N)))) (AdvVP (ComplV2 eat_V2 (UsePron he_Pron)) already_Adv)	große kalte Städte essen ihn schon	großen kalten Städte essen ihn schon
+PredVPS (UsePron he_Pron) (UseV live_V)	er lebt	er lebt
+PredVPS (DetCN the_Det (UseN grammar_N)) (UseComp (CompAP (PositA ready_A)))	die Grammatik ist fertig	die Grammatik ist bereit
+PredVPS (DetCN a_Det (UseN book_N)) (AdvVP (UseV run_V) (PrepNP with_Prep (DetCN thePl_Det (UseN book_N))))	ein Buch läuft mit den Büchern	ein Buch rennt mit den Büchern
+PredVPS (UsePron she_Pron) (UseV walk_V)	sie geht	sie läuft
+PredVPS (DetCN aPl_Det (AdjCN (PositA clean_A) (UseN bird_N))) (UseV swim_V)	reine Vögel schwimmen	sauberen Vögel schwimmen
+PredVPS (UsePron she_Pron) (ComplV2 love_V2 (UsePron he_Pron))	sie liebt ihn	sie liebt ihn
+PredVPS (UsePron she_Pron) (ComplV2 teach_V2 (UsePron she_Pron))	sie unterrichtet sie	sie unterrichtet sie
+PredVPS (UsePron they_Pron) (AdvVP (UseV go_V) (PrepNP on_Prep (DetCN thePl_Det (UseN cloud_N))))	sie gehen auf den Wolken	sie gehen auf den Wolken
+PredVPS (DetCN the_Det (AdjCN (PositA clever_A) (UseN music_N))) (UseV run_V)	die kluge Musik läuft	die schlaue Musik rennt
+PredVPS (UsePron she_Pron) (AdvVP (AdvVP (ComplV2 eat_V2 (UsePron they_Pron)) (PrepNP with_Prep (UsePron they_Pron))) now_Adv)	sie isst sie mit ihnen jetzt	sie isst sie mit ihnen jetzt
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA dirty_A)))	sie sind schmutzig	sie sind dreckig
+PredVPS (DetCN aPl_Det (UseN dog_N)) (AdvVP (UseV play_V) now_Adv)	Hunde spielen jetzt	Hunde spielen jetzt
+PredVPS (UsePron she_Pron) (UseV live_V)	sie lebt	sie lebt
+PredVPS (UsePron she_Pron) (ComplV2 drink_V2 (DetCN aPl_Det (UseN music_N)))	sie trinkt Musiken	sie trinkt Musiken
+PredVPS (DetCN the_Det (UseN music_N)) (UseComp (CompAP (PositA red_A)))	die Musik ist rot	die Musik ist rot
+PredVPS (UsePron she_Pron) (UseV sleep_V)	sie schläft	sie schläft
+PredVPS (UsePron she_Pron) (ComplV2 eat_V2 (DetCN the_Det (AdjCN (PositA white_A) (UseN baby_N))))	sie isst das weiße Baby	sie isst das weiße Baby
+PredVPS (UsePron he_Pron) (ComplV2 eat_V2 (DetCN a_Det (AdjCN (PositA small_A) (UseN animal_N))))	er isst ein kleines Tier	er isst ein kleine Tier
+PredVPS (UsePron they_Pron) (UseV run_V)	sie laufen	sie rennen
+PredVPS (UsePron he_Pron) (AdvVP (UseV go_V) now_Adv)	er geht jetzt	er geht jetzt
+PredVPS (DetCN thePl_Det (AdjCN (PositA heavy_A) (AdjCN (PositA clean_A) (UseN beer_N)))) (ComplV2 teach_V2 (DetCN thePl_Det (UseN music_N)))	die schweren reinen Biere unterrichten die Musiken	die schweren sauberen Biere unterrichten die Musiken
+PredVPS (DetCN thePl_Det (UseN bird_N)) (UseV go_V)	die Vögel gehen	die Vögel gehen
+PredVPS (UsePron she_Pron) (ComplV2 buy_V2 (DetCN aPl_Det (AdjCN (PositA clean_A) (UseN cloud_N))))	sie kauft reine Wolken	sie kauft sauberen Wolken
+PredVPS (DetCN aPl_Det (AdjCN (PositA small_A) (AdjCN (PositA good_A) (UseN river_N)))) (AdvVP (UseComp (CompAP (PositA small_A))) (PrepNP in_Prep (UsePron he_Pron)))	kleine gute Flüsse sind klein in ihm	kleinen guten Flüsse sind klein in ihm
+PredVPS (DetCN the_Det (UseN milk_N)) (ComplV2 understand_V2 (UsePron she_Pron))	die Milch versteht sie	die Milch versteht sie
+PredVPS (DetCN aPl_Det (UseN dog_N)) (UseComp (CompAP (PositA warm_A)))	Hunde sind warm	Hunde sind warm
+PredVPS (DetCN thePl_Det (UseN tree_N)) (UseComp (CompAP (PositA clean_A)))	die Bäume sind rein	die Bäume sind sauber
+PredVPS (DetCN a_Det (UseN car_N)) (UseComp (CompAP (PositA green_A)))	ein Wagen ist grün	ein Auto ist grün
+PredVPS (DetCN the_Det (UseN woman_N)) (UseV sleep_V)	die Frau schläft	die Frau schläft
+PredVPS (UsePron he_Pron) (ComplV2 find_V2 (DetCN aPl_Det (AdjCN (PositA cold_A) (UseN beer_N))))	er findet kalte Biere	er findet kalten Biere
+PredVPS (DetCN the_Det (AdjCN (PositA clean_A) (AdjCN (PositA cold_A) (UseN boy_N)))) (UseComp (CompAP (PositA new_A)))	der reine kalte Junge ist neu	der saubere kalte Junge ist neu
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA yellow_A)))	sie ist gelb	sie ist gelb
+PredVPS (UsePron he_Pron) (UseV jump_V)	er springt	er springt
+PredVPS (DetCN the_Det (AdjCN (PositA cold_A) (UseN woman_N))) (ComplV2 drink_V2 (DetCN a_Det (UseN language_N)))	die kalte Frau trinkt eine Sprache	die kalte Frau trinkt eine Sprache
+PredVPS (DetCN the_Det (UseN apple_N)) (UseV run_V)	der Apfel läuft	der Apfel rennt
+PredVPS (DetCN thePl_Det (UseN book_N)) (AdvVP (ComplV2 find_V2 (UsePron he_Pron)) now_Adv)	die Bücher finden ihn jetzt	die Bücher finden ihn jetzt
+PredVPS (UsePron she_Pron) (AdvVP (ComplV2 love_V2 (DetCN aPl_Det (UseN beer_N))) now_Adv)	sie liebt Biere jetzt	sie liebt Biere jetzt
+PredVPS (UsePron she_Pron) (AdvVP (ComplV2 see_V2 (DetCN aPl_Det (UseN bike_N))) (PrepNP with_Prep (UsePron she_Pron)))	sie sieht Fahrräder mit ihr	sie sieht Fahrräder mit ihr
+PredVPS (UsePron he_Pron) (AdvVP (UseComp (CompAP (PositA good_A))) (PrepNP on_Prep (DetCN a_Det (UseN fire_N))))	er ist gut auf einem Feuer	er ist gut auf einem Feuer
+PredVPS (DetCN thePl_Det (AdjCN (PositA small_A) (UseN man_N))) (AdvVP (ComplV2 kill_V2 (UsePron they_Pron)) (PrepNP in_Prep (UsePron they_Pron)))	die kleinen Männer töten sie in ihnen	die kleinen Männer töten sie in ihnen
+PredVPS (DetCN thePl_Det (UseN dog_N)) (UseV jump_V)	die Hunde springen	die Hunde springen
+PredVPS (DetCN thePl_Det (AdjCN (PositA small_A) (AdjCN (PositA white_A) (UseN horse_N)))) (AdvVP (UseComp (CompAP (PositA new_A))) (PrepNP in_Prep (UsePron they_Pron)))	die kleinen weißen Pferde sind neu in ihnen	die kleinen weißen Pferde sind neu in ihnen
+PredVPS (DetCN a_Det (AdjCN (PositA clever_A) (UseN man_N))) (AdvVP (UseV sleep_V) (PrepNP with_Prep (UsePron she_Pron)))	ein kluger Mann schläft mit ihr	ein schlaue Mann schläft mit ihr
+PredVPS (UsePron he_Pron) (UseV swim_V)	er schwimmt	er schwimmt
+PredVPS (DetCN the_Det (UseN cow_N)) (UseV walk_V)	die Kuh geht	die Kuh läuft
+PredVPS (DetCN thePl_Det (AdjCN (PositA ready_A) (UseN dog_N))) (AdvVP (ComplV2 find_V2 (UsePron she_Pron)) (PrepNP in_Prep (UsePron she_Pron)))	die fertigen Hunde finden sie in ihr	die bereiten Hunde finden sie in ihr
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA green_A)))	er ist grün	er ist grün
+PredVPS (UsePron they_Pron) (AdvVP (UseV sleep_V) (PrepNP with_Prep (DetCN aPl_Det (UseN tree_N))))	sie schlafen mit Bäumen	sie schlafen mit Bäume
+PredVPS (DetCN a_Det (UseN fish_N)) (UseV come_V)	ein Fisch kommt	ein Fisch kommt
+PredVPS (DetCN the_Det (AdjCN (PositA black_A) (UseN train_N))) (AdvVP (ComplV2 understand_V2 (DetCN thePl_Det (UseN man_N))) already_Adv)	der schwarze Zug versteht die Männer schon	der schwarze Zug versteht die Männer schon
+PredVPS (UsePron she_Pron) (ComplV2 kill_V2 (DetCN aPl_Det (UseN music_N)))	sie tötet Musiken	sie tötet Musiken
+PredVPS (DetCN aPl_Det (UseN tree_N)) (UseComp (CompAP (PositA hot_A)))	Bäume sind heiß	Bäume sind heiß
+PredVPS (DetCN aPl_Det (AdjCN (PositA yellow_A) (UseN star_N))) (AdvVP (UseComp (CompAP (PositA new_A))) now_Adv)	gelbe Sterne sind neu jetzt	gelben Sterne sind neu jetzt
+PredVPS (DetCN the_Det (AdjCN (PositA yellow_A) (AdjCN (PositA white_A) (UseN girl_N)))) (AdvVP (UseComp (CompAP (PositA clever_A))) already_Adv)	das gelbe weiße Mädchen ist klug schon	das gelbe weiße Mädchen ist schlau schon
+PredVPS (DetCN aPl_Det (UseN wine_N)) (UseV travel_V)	Weine reisen	Weine reisen
+PredVPS (UsePron they_Pron) (AdvVP (AdvVP (AdvVP (UseV walk_V) now_Adv) (PrepNP in_Prep (UsePron she_Pron))) now_Adv)	sie gehen jetzt in ihr jetzt	sie laufen jetzt in ihr jetzt
+PredVPS (DetCN a_Det (AdjCN (PositA red_A) (AdjCN (PositA good_A) (UseN grammar_N)))) (UseComp (CompAP (PositA heavy_A)))	eine rote gute Grammatik ist schwer	eine rote gute Grammatik ist schwer
+PredVPS (UsePron he_Pron) (UseV come_V)	er kommt	er kommt
+PredVPS (UsePron they_Pron) (UseV come_V)	sie kommen	sie kommen
+PredVPS (UsePron they_Pron) (ComplV2 break_V2 (UsePron he_Pron))	sie zerschlagen ihn	sie brechen ihn
+PredVPS (UsePron she_Pron) (AdvVP (UseV come_V) already_Adv)	sie kommt schon	sie kommt schon
+PredVPS (UsePron he_Pron) (ComplV2 break_V2 (DetCN a_Det (AdjCN (PositA hot_A) (UseN grammar_N))))	er zerschlägt eine heiße Grammatik	er bricht eine heiße Grammatik
+PredVPS (DetCN aPl_Det (AdjCN (PositA good_A) (UseN river_N))) (UseV go_V)	gute Flüsse gehen	guten Flüsse gehen
+PredVPS (UsePron they_Pron) (ComplV2 drink_V2 (UsePron they_Pron))	sie trinken sie	sie trinken sie
+PredVPS (DetCN the_Det (UseN tree_N)) (AdvVP (AdvVP (ComplV2 buy_V2 (UsePron she_Pron)) already_Adv) (PrepNP in_Prep (UsePron they_Pron)))	der Baum kauft sie schon in ihnen	der Baum kauft sie schon in ihnen
+PredVPS (UsePron she_Pron) (UseV walk_V)	sie geht	sie läuft
+PredVPS (DetCN a_Det (AdjCN (PositA ready_A) (UseN grammar_N))) (UseComp (CompAP (PositA blue_A)))	eine fertige Grammatik ist blau	eine bereite Grammatik ist blau
+PredVPS (UsePron he_Pron) (UseV swim_V)	er schwimmt	er schwimmt
+PredVPS (DetCN the_Det (UseN horse_N)) (UseComp (CompAP (PositA clever_A)))	das Pferd ist klug	das Pferd ist schlau
+PredVPS (UsePron he_Pron) (AdvVP (AdvVP (ComplV2 read_V2 (UsePron she_Pron)) already_Adv) now_Adv)	er liest sie schon jetzt	er liest sie schon jetzt
+PredVPS (UsePron they_Pron) (ComplV2 read_V2 (DetCN thePl_Det (AdjCN (PositA good_A) (UseN cloud_N))))	sie lesen die guten Wolken	sie lesen die guten Wolken
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA white_A)))	er ist weiß	er ist weiß
+PredVPS (DetCN the_Det (UseN tree_N)) (UseV travel_V)	der Baum reist	der Baum reist
+PredVPS (DetCN thePl_Det (UseN boat_N)) (ComplV2 wait_V2 (DetCN thePl_Det (AdjCN (PositA good_A) (UseN boy_N))))	die Boote warten auf die guten Jungen	die Boote warten auf die guten Jungen
+PredVPS (DetCN a_Det (UseN house_N)) (UseComp (CompAP (PositA clever_A)))	ein Haus ist klug	ein Haus ist schlau
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA cold_A)))	sie sind kalt	sie sind kalt
+PredVPS (DetCN thePl_Det (AdjCN (PositA black_A) (AdjCN (PositA warm_A) (UseN man_N)))) (UseComp (CompAP (PositA good_A)))	die schwarzen warmen Männer sind gut	die schwarzen warmen Männer sind gut
+PredVPS (DetCN aPl_Det (AdjCN (PositA red_A) (AdjCN (PositA cold_A) (UseN star_N)))) (AdvVP (UseComp (CompAP (PositA good_A))) now_Adv)	rote kalte Sterne sind gut jetzt	roten kalten Sterne sind gut jetzt
+PredVPS (DetCN the_Det (AdjCN (PositA yellow_A) (UseN computer_N))) (AdvVP (UseV go_V) now_Adv)	der gelbe Rechner geht jetzt	der gelbe Computer geht jetzt
+PredVPS (DetCN a_Det (UseN friend_N)) (UseComp (CompAP (PositA ready_A)))	ein Freund ist fertig	ein Freund ist bereit
+PredVPS (DetCN a_Det (UseN man_N)) (UseComp (CompAP (PositA ready_A)))	ein Mann ist fertig	ein Mann ist bereit
+PredVPS (DetCN a_Det (AdjCN (PositA young_A) (UseN cloud_N))) (AdvVP (UseComp (CompAP (PositA green_A))) now_Adv)	eine junge Wolke ist grün jetzt	eine junge Wolke ist grün jetzt
+PredVPS (DetCN the_Det (AdjCN (PositA yellow_A) (UseN car_N))) (ComplV2 teach_V2 (UsePron they_Pron))	der gelbe Wagen unterrichtet sie	das gelbe Auto unterrichtet sie
+PredVPS (DetCN thePl_Det (UseN language_N)) (AdvVP (UseV go_V) already_Adv)	die Sprachen gehen schon	die Sprachen gehen schon
+PredVPS (DetCN the_Det (UseN river_N)) (UseV run_V)	der Fluß läuft	der Fluss rennt
+PredVPS (DetCN a_Det (AdjCN (PositA black_A) (AdjCN (PositA hot_A) (UseN water_N)))) (UseV jump_V)	ein schwarzes heißes Wasser springt	ein schwarze heiße Wasser springt
+PredVPS (DetCN the_Det (UseN ship_N)) (UseComp (CompAP (PositA old_A)))	das Schiff ist alt	das Schiff ist alt
+PredVPS (DetCN the_Det (UseN fish_N)) (UseV walk_V)	der Fisch geht	der Fisch läuft
+PredVPS (UsePron they_Pron) (UseV go_V)	sie gehen	sie gehen
+PredVPS (DetCN aPl_Det (AdjCN (PositA big_A) (UseN cat_N))) (ComplV2 eat_V2 (DetCN aPl_Det (AdjCN (PositA cold_A) (UseN car_N))))	große Katzen essen kalte Wagen	großen Katzen essen kalten Autos
+PredVPS (UsePron she_Pron) (ComplV2 understand_V2 (DetCN thePl_Det (AdjCN (PositA young_A) (UseN boat_N))))	sie versteht die jungen Boote	sie versteht die jungen Boote
+PredVPS (DetCN thePl_Det (AdjCN (PositA heavy_A) (UseN cloud_N))) (ComplV2 see_V2 (DetCN a_Det (UseN language_N)))	die schweren Wolken sehen eine Sprache	die schweren Wolken sehen eine Sprache
+PredVPS (UsePron he_Pron) (ComplV2 teach_V2 (UsePron she_Pron))	er unterrichtet sie	er unterrichtet sie
+PredVPS (UsePron he_Pron) (UseV play_V)	er spielt	er spielt
+PredVPS (UsePron they_Pron) (ComplV2 drink_V2 (DetCN the_Det (AdjCN (PositA heavy_A) (UseN car_N))))	sie trinken den schweren Wagen	sie trinken das schwere Auto
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA clean_A)))	er ist rein	er ist sauber
+PredVPS (UsePron he_Pron) (UseV swim_V)	er schwimmt	er schwimmt
+PredVPS (DetCN aPl_Det (AdjCN (PositA clean_A) (UseN ship_N))) (ComplV2 drink_V2 (DetCN aPl_Det (AdjCN (PositA bad_A) (UseN house_N))))	reine Schiffe trinken schlechte Häuser	sauberen Schiffe trinken schlechten Häuser
+PredVPS (DetCN a_Det (AdjCN (PositA heavy_A) (UseN house_N))) (AdvVP (UseV go_V) now_Adv)	ein schweres Haus geht jetzt	ein schwere Haus geht jetzt
+PredVPS (UsePron she_Pron) (AdvVP (ComplV2 buy_V2 (UsePron he_Pron)) now_Adv)	sie kauft ihn jetzt	sie kauft ihn jetzt
+PredVPS (UsePron he_Pron) (AdvVP (UseV come_V) now_Adv)	er kommt jetzt	er kommt jetzt
+PredVPS (UsePron she_Pron) (AdvVP (ComplV2 read_V2 (DetCN aPl_Det (UseN cat_N))) (PrepNP with_Prep (DetCN the_Det (UseN cat_N))))	sie liest Katzen mit der Katze	sie liest Katzen mit der Katze
+PredVPS (UsePron he_Pron) (ComplV2 love_V2 (UsePron he_Pron))	er liebt ihn	er liebt ihn
+PredVPS (UsePron he_Pron) (AdvVP (AdvVP (UseV play_V) already_Adv) now_Adv)	er spielt schon jetzt	er spielt schon jetzt
+PredVPS (UsePron they_Pron) (ComplV2 eat_V2 (UsePron they_Pron))	sie essen sie	sie essen sie
+PredVPS (DetCN a_Det (UseN bread_N)) (ComplV2 see_V2 (DetCN the_Det (AdjCN (PositA small_A) (UseN tree_N))))	ein Brot sieht den kleinen Baum	ein Brot sieht den kleinen Baumen
+PredVPS (DetCN thePl_Det (AdjCN (PositA hot_A) (AdjCN (PositA dirty_A) (UseN city_N)))) (AdvVP (UseV play_V) (PrepNP on_Prep (DetCN aPl_Det (UseN fire_N))))	die heißen schmutzigen Städte spielen auf Feuern	die heißen dreckigen Städte spielen auf Feuern
+PredVPS (DetCN a_Det (AdjCN (PositA white_A) (AdjCN (PositA heavy_A) (UseN computer_N)))) (AdvVP (AdvVP (AdvVP (UseV play_V) already_Adv) now_Adv) (PrepNP with_Prep (UsePron they_Pron)))	ein weißer schwerer Rechner spielt schon jetzt mit ihnen	ein weiße schwere Computer spielt schon jetzt mit ihnen
+PredVPS (DetCN thePl_Det (AdjCN (PositA cold_A) (UseN fire_N))) (AdvVP (UseComp (CompAP (PositA clean_A))) (PrepNP with_Prep (DetCN aPl_Det (UseN wine_N))))	die kalten Feuer sind rein mit Weinen	die kalten Feuer sind sauber mit Weine
+PredVPS (DetCN aPl_Det (UseN music_N)) (UseV come_V)	Musiken kommen	Musiken kommen
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA green_A)))	sie ist grün	sie ist grün
+PredVPS (DetCN aPl_Det (UseN baby_N)) (UseComp (CompAP (PositA small_A)))	Babies sind klein	Babys sind klein
+PredVPS (UsePron she_Pron) (ComplV2 see_V2 (DetCN the_Det (UseN cow_N)))	sie sieht die Kuh	sie sieht die Kuh
+PredVPS (DetCN the_Det (AdjCN (PositA warm_A) (UseN horse_N))) (UseV sleep_V)	das warme Pferd schläft	das warme Pferd schläft
+PredVPS (UsePron they_Pron) (UseV walk_V)	sie gehen	sie laufen
+PredVPS (DetCN thePl_Det (AdjCN (PositA bad_A) (AdjCN (PositA green_A) (UseN car_N)))) (ComplV2 buy_V2 (DetCN thePl_Det (AdjCN (PositA big_A) (UseN dog_N))))	die schlechten grünen Wagen kaufen die großen Hunde	die schlechten grünen Autos kaufen die großen Hunde
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA heavy_A)))	sie sind schwer	sie sind schwer
+PredVPS (DetCN a_Det (AdjCN (PositA blue_A) (AdjCN (PositA cold_A) (UseN apple_N)))) (AdvVP (AdvVP (UseV come_V) already_Adv) now_Adv)	ein blauer kalter Apfel kommt schon jetzt	ein blaue kalte Apfel kommt schon jetzt
+PredVPS (DetCN thePl_Det (AdjCN (PositA blue_A) (UseN boat_N))) (ComplV2 teach_V2 (UsePron he_Pron))	die blauen Boote unterrichten ihn	die blauen Boote unterrichten ihn
+PredVPS (UsePron he_Pron) (AdvVP (ComplV2 buy_V2 (DetCN a_Det (UseN book_N))) now_Adv)	er kauft ein Buch jetzt	er kauft ein Buch jetzt
+PredVPS (DetCN thePl_Det (AdjCN (PositA heavy_A) (UseN cloud_N))) (AdvVP (UseV travel_V) now_Adv)	die schweren Wolken reisen jetzt	die schweren Wolken reisen jetzt
+PredVPS (DetCN thePl_Det (AdjCN (PositA yellow_A) (AdjCN (PositA new_A) (UseN river_N)))) (UseComp (CompAP (PositA heavy_A)))	die gelben neuen Flüsse sind schwer	die gelben neuen Flüsse sind schwer
+PredVPS (UsePron they_Pron) (UseV run_V)	sie laufen	sie rennen
+PredVPS (DetCN thePl_Det (UseN bird_N)) (UseV travel_V)	die Vögel reisen	die Vögel reisen
+PredVPS (DetCN the_Det (UseN dog_N)) (UseV travel_V)	der Hund reist	der Hund reist
+PredVPS (DetCN aPl_Det (UseN apple_N)) (UseV live_V)	Äpfel leben	Äpfel leben
+PredVPS (DetCN aPl_Det (UseN blood_N)) (AdvVP (ComplV2 love_V2 (UsePron they_Pron)) (PrepNP with_Prep (DetCN a_Det (UseN horse_N))))	Blute lieben sie mit einem Pferd	Blute lieben sie mit einem Pferd
+PredVPS (DetCN the_Det (AdjCN (PositA old_A) (AdjCN (PositA new_A) (UseN blood_N)))) (ComplV2 eat_V2 (UsePron he_Pron))	das alte neue Blut isst ihn	das alte neue Blut isst ihn
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA ready_A)))	sie ist fertig	sie ist bereit
+PredVPS (DetCN the_Det (AdjCN (PositA warm_A) (AdjCN (PositA ready_A) (UseN cloud_N)))) (UseV jump_V)	die warme fertige Wolke springt	die warme bereite Wolke springt
+PredVPS (UsePron they_Pron) (AdvVP (ComplV2 teach_V2 (DetCN thePl_Det (UseN wine_N))) now_Adv)	sie unterrichten die Weine jetzt	sie unterrichten die Weine jetzt
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA small_A)))	sie ist klein	sie ist klein
+PredVPS (DetCN the_Det (UseN car_N)) (ComplV2 buy_V2 (UsePron he_Pron))	der Wagen kauft ihn	das Auto kauft ihn
+PredVPS (DetCN thePl_Det (UseN wine_N)) (UseComp (CompAP (PositA blue_A)))	die Weine sind blau	die Weine sind blau
+PredVPS (DetCN thePl_Det (UseN beer_N)) (UseComp (CompAP (PositA cold_A)))	die Biere sind kalt	die Biere sind kalt
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA good_A)))	sie sind gut	sie sind gut
+PredVPS (DetCN a_Det (UseN beer_N)) (UseComp (CompAP (PositA warm_A)))	ein Bier ist warm	ein Bier ist warm
+PredVPS (UsePron they_Pron) (AdvVP (ComplV2 teach_V2 (UsePron they_Pron)) (PrepNP with_Prep (UsePron she_Pron)))	sie unterrichten sie mit ihr	sie unterrichten sie mit ihr
+PredVPS (DetCN a_Det (UseN sea_N)) (ComplV2 teach_V2 (DetCN thePl_Det (AdjCN (PositA new_A) (UseN sea_N))))	ein Meer unterrichtet die neuen Meere	ein Meer unterrichtet die neuen Meere
+PredVPS (DetCN the_Det (UseN book_N)) (UseV jump_V)	das Buch springt	das Buch springt
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA hot_A)))	er ist heiß	er ist heiß
+PredVPS (UsePron she_Pron) (AdvVP (UseComp (CompAP (PositA heavy_A))) already_Adv)	sie ist schwer schon	sie ist schwer schon
+PredVPS (UsePron she_Pron) (AdvVP (AdvVP (UseV go_V) (PrepNP in_Prep (UsePron they_Pron))) (PrepNP with_Prep (DetCN aPl_Det (UseN sea_N))))	sie geht in ihnen mit Meeren	sie geht in ihnen mit Meeren
+PredVPS (DetCN thePl_Det (UseN milk_N)) (UseV run_V)	die Milche laufen	die rennen
+PredVPS (DetCN a_Det (AdjCN (PositA hot_A) (UseN apple_N))) (AdvVP (ComplV2 love_V2 (DetCN thePl_Det (UseN grammar_N))) (PrepNP on_Prep (DetCN thePl_Det (UseN bread_N))))	ein heißer Apfel liebt die Grammatiken auf den Broten	ein heiße Apfel liebt die Grammatiken auf den Broten
+PredVPS (DetCN aPl_Det (UseN fire_N)) (UseV swim_V)	Feuer schwimmen	Feuer schwimmen
+PredVPS (DetCN the_Det (UseN boat_N)) (ComplV2 kill_V2 (DetCN thePl_Det (UseN fire_N)))	das Boot tötet die Feuer	das Boot tötet die Feuer
+PredVPS (UsePron she_Pron) (UseV come_V)	sie kommt	sie kommt
+PredVPS (DetCN the_Det (AdjCN (PositA new_A) (AdjCN (PositA yellow_A) (UseN car_N)))) (UseV live_V)	der neue gelbe Wagen lebt	das neue gelbe Auto lebt
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA hot_A)))	sie ist heiß	sie ist heiß
+PredVPS (UsePron they_Pron) (UseV go_V)	sie gehen	sie gehen
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA big_A)))	sie ist groß	sie ist groß
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA dirty_A)))	er ist schmutzig	er ist dreckig
+PredVPS (UsePron they_Pron) (AdvVP (UseV swim_V) now_Adv)	sie schwimmen jetzt	sie schwimmen jetzt
+PredVPS (UsePron she_Pron) (UseV sleep_V)	sie schläft	sie schläft
+PredVPS (DetCN the_Det (AdjCN (PositA red_A) (UseN dog_N))) (UseComp (CompAP (PositA dirty_A)))	der rote Hund ist schmutzig	der rote Hund ist dreckig
+PredVPS (DetCN a_Det (AdjCN (PositA blue_A) (UseN boat_N))) (AdvVP (ComplV2 break_V2 (DetCN a_Det (UseN tree_N))) already_Adv)	ein blaues Boot zerschlägt einen Baum schon	ein blaue Boot bricht einen Baumen schon
+PredVPS (DetCN aPl_Det (UseN horse_N)) (ComplV2 see_V2 (DetCN aPl_Det (UseN man_N)))	Pferde sehen Männer	Pferde sehen Männer
+PredVPS (UsePron he_Pron) (UseV swim_V)	er schwimmt	er schwimmt
+PredVPS (UsePron she_Pron) (ComplV2 read_V2 (UsePron they_Pron))	sie liest sie	sie liest sie
+PredVPS (DetCN a_Det (UseN man_N)) (ComplV2 read_V2 (DetCN aPl_Det (UseN boy_N)))	ein Mann liest Jungen	ein Mann liest Jungen
+PredVPS (DetCN thePl_Det (UseN dog_N)) (UseComp (CompAP (PositA blue_A)))	die Hunde sind blau	die Hunde sind blau
+PredVPS (DetCN thePl_Det (UseN friend_N)) (AdvVP (UseV come_V) (PrepNP with_Prep (UsePron he_Pron)))	die Freunde kommen mit ihm	die Freunde kommen mit ihm
+PredVPS (DetCN the_Det (AdjCN (PositA black_A) (AdjCN (PositA clean_A) (UseN apple_N)))) (ComplV2 read_V2 (DetCN the_Det (UseN bike_N)))	der schwarze reine Apfel liest das Fahrrad	der schwarze saubere Apfel liest das Fahrrad
+PredVPS (DetCN aPl_Det (AdjCN (PositA young_A) (UseN man_N))) (ComplV2 read_V2 (UsePron he_Pron))	junge Männer lesen ihn	jungen Männer lesen ihn
+PredVPS (DetCN thePl_Det (AdjCN (PositA new_A) (UseN boy_N))) (UseV come_V)	die neuen Jungen kommen	die neuen Jungen kommen
+PredVPS (DetCN thePl_Det (UseN man_N)) (UseComp (CompAP (PositA small_A)))	die Männer sind klein	die Männer sind klein
+PredVPS (DetCN the_Det (AdjCN (PositA dirty_A) (UseN bread_N))) (ComplV2 eat_V2 (DetCN a_Det (AdjCN (PositA hot_A) (UseN animal_N))))	das schmutzige Brot isst ein heißes Tier	das dreckige Brot isst ein heiße Tier
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA new_A)))	sie ist neu	sie ist neu
+PredVPS (DetCN a_Det (UseN cat_N)) (AdvVP (ComplV2 break_V2 (UsePron she_Pron)) (PrepNP on_Prep (UsePron he_Pron)))	eine Katze zerschlägt sie auf ihm	eine Katze bricht sie auf ihm
+PredVPS (DetCN the_Det (AdjCN (PositA hot_A) (AdjCN (PositA green_A) (UseN boy_N)))) (ComplV2 drink_V2 (UsePron she_Pron))	der heiße grüne Junge trinkt sie	der heiße grüne Junge trinkt sie
+PredVPS (DetCN thePl_Det (UseN child_N)) (AdvVP (AdvVP (ComplV2 kill_V2 (UsePron she_Pron)) already_Adv) (PrepNP in_Prep (UsePron he_Pron)))	die Kinder töten sie schon in ihm	die Kinder töten sie schon in ihm
+PredVPS (DetCN the_Det (UseN beer_N)) (ComplV2 understand_V2 (DetCN thePl_Det (UseN baby_N)))	das Bier versteht die Babies	das Bier versteht die Babys
+PredVPS (DetCN a_Det (AdjCN (PositA old_A) (UseN fire_N))) (AdvVP (AdvVP (ComplV2 love_V2 (UsePron she_Pron)) already_Adv) already_Adv)	ein altes Feuer liebt sie schon schon	ein alte Feuer liebt sie schon schon
+PredVPS (UsePron he_Pron) (ComplV2 buy_V2 (DetCN the_Det (AdjCN (PositA ready_A) (UseN boat_N))))	er kauft das fertige Boot	er kauft das bereite Boot
+PredVPS (DetCN aPl_Det (UseN train_N)) (UseV play_V)	Züge spielen	Züge spielen
+PredVPS (DetCN aPl_Det (AdjCN (PositA green_A) (UseN apple_N))) (ComplV2 drink_V2 (UsePron he_Pron))	grüne Äpfel trinken ihn	grünen Äpfel trinken ihn
+PredVPS (DetCN aPl_Det (UseN girl_N)) (AdvVP (UseV come_V) (PrepNP with_Prep (DetCN aPl_Det (UseN friend_N))))	Mädchen kommen mit Freunden	Mädchen kommen mit Freunde
+PredVPS (UsePron she_Pron) (UseV travel_V)	sie reist	sie reist
+PredVPS (DetCN the_Det (AdjCN (PositA black_A) (UseN fire_N))) (UseV run_V)	das schwarze Feuer läuft	das schwarze Feuer rennt
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA ready_A)))	er ist fertig	er ist bereit
+PredVPS (UsePron she_Pron) (AdvVP (UseV run_V) already_Adv)	sie läuft schon	sie rennt schon
+PredVPS (UsePron she_Pron) (ComplV2 read_V2 (UsePron they_Pron))	sie liest sie	sie liest sie
+PredVPS (UsePron she_Pron) (UseV play_V)	sie spielt	sie spielt
+PredVPS (DetCN thePl_Det (AdjCN (PositA dirty_A) (UseN car_N))) (UseV travel_V)	die schmutzigen Wagen reisen	die dreckigen Autos reisen
+PredVPS (UsePron she_Pron) (UseV go_V)	sie geht	sie geht
+PredVPS (DetCN a_Det (AdjCN (PositA clever_A) (AdjCN (PositA hot_A) (UseN cloud_N)))) (UseComp (CompAP (PositA dirty_A)))	eine kluge heiße Wolke ist schmutzig	eine schlaue heiße Wolke ist dreckig
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA yellow_A)))	sie ist gelb	sie ist gelb
+PredVPS (DetCN aPl_Det (AdjCN (PositA white_A) (AdjCN (PositA dirty_A) (UseN wine_N)))) (UseV walk_V)	weiße schmutzige Weine gehen	weißen dreckigen Weine laufen
+PredVPS (DetCN a_Det (UseN ship_N)) (UseV swim_V)	ein Schiff schwimmt	ein Schiff schwimmt
+PredVPS (DetCN a_Det (UseN dog_N)) (ComplV2 understand_V2 (UsePron she_Pron))	ein Hund versteht sie	ein Hund versteht sie
+PredVPS (DetCN aPl_Det (AdjCN (PositA black_A) (AdjCN (PositA blue_A) (UseN milk_N)))) (UseComp (CompAP (PositA bad_A)))	schwarze blaue Milche sind schlecht	schwarzen blauen sind schlecht
+PredVPS (DetCN the_Det (UseN boy_N)) (UseV travel_V)	der Junge reist	der Junge reist
+PredVPS (DetCN the_Det (UseN horse_N)) (UseComp (CompAP (PositA small_A)))	das Pferd ist klein	das Pferd ist klein
+PredVPS (UsePron they_Pron) (AdvVP (AdvVP (ComplV2 eat_V2 (UsePron he_Pron)) now_Adv) now_Adv)	sie essen ihn jetzt jetzt	sie essen ihn jetzt jetzt
+PredVPS (DetCN thePl_Det (UseN star_N)) (UseComp (CompAP (PositA young_A)))	die Sterne sind jung	die Sterne sind jung
+PredVPS (DetCN thePl_Det (UseN boy_N)) (UseComp (CompAP (PositA small_A)))	die Jungen sind klein	die Jungen sind klein
+PredVPS (UsePron they_Pron) (AdvVP (UseV jump_V) (PrepNP on_Prep (UsePron they_Pron)))	sie springen auf ihnen	sie springen auf ihnen
+PredVPS (UsePron she_Pron) (AdvVP (AdvVP (ComplV2 find_V2 (UsePron he_Pron)) already_Adv) already_Adv)	sie findet ihn schon schon	sie findet ihn schon schon
+PredVPS (DetCN thePl_Det (UseN blood_N)) (ComplV2 break_V2 (DetCN a_Det (AdjCN (PositA black_A) (UseN bird_N))))	die Blute zerschlagen einen schwarzen Vogel	die Blute brechen einen schwarzen Vogelen
+PredVPS (DetCN the_Det (AdjCN (PositA ready_A) (AdjCN (PositA dirty_A) (UseN boat_N)))) (UseComp (CompAP (PositA clever_A)))	das fertige schmutzige Boot ist klug	das bereite dreckige Boot ist schlau
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA cold_A)))	sie sind kalt	sie sind kalt
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA heavy_A)))	sie ist schwer	sie ist schwer
+PredVPS (DetCN the_Det (UseN river_N)) (AdvVP (AdvVP (AdvVP (UseV live_V) now_Adv) already_Adv) (PrepNP with_Prep (UsePron they_Pron)))	der Fluß lebt jetzt schon mit ihnen	der Fluss lebt jetzt schon mit ihnen
+PredVPS (UsePron he_Pron) (UseV travel_V)	er reist	er reist
+PredVPS (DetCN aPl_Det (AdjCN (PositA small_A) (UseN bike_N))) (ComplV2 understand_V2 (DetCN aPl_Det (UseN fish_N)))	kleine Fahrräder verstehen Fische	kleinen Fahrräder verstehen Fische
+PredVPS (DetCN a_Det (UseN fire_N)) (AdvVP (ComplV2 break_V2 (DetCN aPl_Det (UseN river_N))) now_Adv)	ein Feuer zerschlägt Flüsse jetzt	ein Feuer bricht Flüsse jetzt
+PredVPS (DetCN a_Det (UseN sea_N)) (ComplV2 wait_V2 (DetCN a_Det (AdjCN (PositA dirty_A) (UseN girl_N))))	ein Meer wartet auf ein schmutziges Mädchen	ein Meer wartet auf ein dreckige Mädchen
+PredVPS (DetCN aPl_Det (AdjCN (PositA heavy_A) (AdjCN (PositA heavy_A) (UseN fish_N)))) (ComplV2 wait_V2 (DetCN aPl_Det (UseN baby_N)))	schwere schwere Fische warten auf Babies	schweren schweren Fische warten auf Babys
+PredVPS (UsePron they_Pron) (AdvVP (ComplV2 eat_V2 (DetCN aPl_Det (UseN friend_N))) now_Adv)	sie essen Freunde jetzt	sie essen Freunde jetzt
+PredVPS (UsePron she_Pron) (ComplV2 love_V2 (DetCN the_Det (UseN cat_N)))	sie liebt die Katze	sie liebt die Katze
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA clean_A)))	er ist rein	er ist sauber
+PredVPS (DetCN a_Det (UseN cat_N)) (UseComp (CompAP (PositA blue_A)))	eine Katze ist blau	eine Katze ist blau
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA new_A)))	sie sind neu	sie sind neu
+PredVPS (DetCN thePl_Det (UseN car_N)) (ComplV2 eat_V2 (UsePron they_Pron))	die Wagen essen sie	die Autos essen sie
+PredVPS (DetCN a_Det (AdjCN (PositA white_A) (AdjCN (PositA black_A) (UseN ship_N)))) (UseComp (CompAP (PositA white_A)))	ein weißes schwarzes Schiff ist weiß	ein weiße schwarze Schiff ist weiß
+PredVPS (DetCN a_Det (AdjCN (PositA clever_A) (AdjCN (PositA dirty_A) (UseN tree_N)))) (UseComp (CompAP (PositA cold_A)))	ein kluger schmutziger Baum ist kalt	ein schlaue dreckige Baum ist kalt
+PredVPS (DetCN aPl_Det (AdjCN (PositA new_A) (AdjCN (PositA young_A) (UseN animal_N)))) (UseComp (CompAP (PositA bad_A)))	neue junge Tiere sind schlecht	neuen jungen Tiere sind schlecht
+PredVPS (DetCN a_Det (UseN house_N)) (UseComp (CompAP (PositA hot_A)))	ein Haus ist heiß	ein Haus ist heiß
+PredVPS (UsePron they_Pron) (ComplV2 love_V2 (UsePron he_Pron))	sie lieben ihn	sie lieben ihn
+PredVPS (DetCN the_Det (AdjCN (PositA new_A) (UseN cloud_N))) (ComplV2 teach_V2 (DetCN aPl_Det (AdjCN (PositA hot_A) (UseN child_N))))	die neue Wolke unterrichtet heiße Kinder	die neue Wolke unterrichtet heißen Kinder
+PredVPS (DetCN aPl_Det (UseN computer_N)) (UseV walk_V)	Rechner gehen	Computer laufen
+PredVPS (DetCN aPl_Det (UseN apple_N)) (ComplV2 find_V2 (UsePron she_Pron))	Äpfel finden sie	Äpfel finden sie
+PredVPS (DetCN aPl_Det (AdjCN (PositA big_A) (UseN grammar_N))) (UseV sleep_V)	große Grammatiken schlafen	großen Grammatiken schlafen
+PredVPS (DetCN a_Det (AdjCN (PositA old_A) (UseN water_N))) (ComplV2 buy_V2 (DetCN thePl_Det (UseN cloud_N)))	ein altes Wasser kauft die Wolken	ein alte Wasser kauft die Wolken
+PredVPS (UsePron she_Pron) (AdvVP (UseComp (CompAP (PositA young_A))) already_Adv)	sie ist jung schon	sie ist jung schon
+PredVPS (DetCN a_Det (UseN beer_N)) (UseComp (CompAP (PositA warm_A)))	ein Bier ist warm	ein Bier ist warm
+PredVPS (DetCN a_Det (AdjCN (PositA heavy_A) (AdjCN (PositA clever_A) (UseN ship_N)))) (UseComp (CompAP (PositA new_A)))	ein schweres kluges Schiff ist neu	ein schwere schlaue Schiff ist neu
+PredVPS (UsePron he_Pron) (UseV play_V)	er spielt	er spielt
+PredVPS (UsePron they_Pron) (ComplV2 love_V2 (UsePron she_Pron))	sie lieben sie	sie lieben sie
+PredVPS (DetCN the_Det (UseN wine_N)) (UseV come_V)	der Wein kommt	der Wein kommt
+PredVPS (DetCN thePl_Det (UseN animal_N)) (UseComp (CompAP (PositA dirty_A)))	die Tiere sind schmutzig	die Tiere sind dreckig
+PredVPS (UsePron they_Pron) (UseV come_V)	sie kommen	sie kommen
+PredVPS (UsePron she_Pron) (UseV travel_V)	sie reist	sie reist
+PredVPS (DetCN a_Det (UseN tree_N)) (AdvVP (UseComp (CompAP (PositA dirty_A))) (PrepNP in_Prep (DetCN aPl_Det (UseN blood_N))))	ein Baum ist schmutzig in Bluten	ein Baum ist dreckig in Bluten
+PredVPS (UsePron she_Pron) (AdvVP (UseV jump_V) now_Adv)	sie springt jetzt	sie springt jetzt
+PredVPS (DetCN a_Det (UseN apple_N)) (AdvVP (ComplV2 see_V2 (UsePron she_Pron)) (PrepNP in_Prep (DetCN aPl_Det (UseN fish_N))))	ein Apfel sieht sie in Fischen	ein Apfel sieht sie in Fische
+PredVPS (UsePron they_Pron) (UseV live_V)	sie leben	sie leben
+PredVPS (DetCN the_Det (UseN bike_N)) (ComplV2 eat_V2 (DetCN a_Det (UseN boat_N)))	das Fahrrad isst ein Boot	das Fahrrad isst ein Boot
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA ready_A)))	sie sind fertig	sie sind bereit
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA red_A)))	sie sind rot	sie sind rot
+PredVPS (DetCN thePl_Det (AdjCN (PositA black_A) (AdjCN (PositA young_A) (UseN cat_N)))) (UseComp (CompAP (PositA young_A)))	die schwarzen jungen Katzen sind jung	die schwarzen jungen Katzen sind jung
+PredVPS (UsePron he_Pron) (ComplV2 teach_V2 (UsePron she_Pron))	er unterrichtet sie	er unterrichtet sie
+PredVPS (DetCN the_Det (AdjCN (PositA red_A) (UseN woman_N))) (UseComp (CompAP (PositA warm_A)))	die rote Frau ist warm	die rote Frau ist warm
+PredVPS (DetCN aPl_Det (AdjCN (PositA clean_A) (AdjCN (PositA clean_A) (UseN dog_N)))) (UseComp (CompAP (PositA bad_A)))	reine reine Hunde sind schlecht	sauberen sauberen Hunde sind schlecht
+PredVPS (DetCN a_Det (AdjCN (PositA old_A) (UseN fire_N))) (UseV live_V)	ein altes Feuer lebt	ein alte Feuer lebt
+PredVPS (UsePron he_Pron) (UseV run_V)	er läuft	er rennt
+PredVPS (DetCN aPl_Det (UseN train_N)) (ComplV2 read_V2 (UsePron they_Pron))	Züge lesen sie	Züge lesen sie
+PredVPS (DetCN a_Det (UseN blood_N)) (UseV play_V)	ein Blut spielt	ein Blut spielt
+PredVPS (DetCN a_Det (UseN city_N)) (UseV run_V)	eine Stadt läuft	eine Stadt rennt
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA small_A)))	sie ist klein	sie ist klein
+PredVPS (UsePron he_Pron) (AdvVP (UseComp (CompAP (PositA clever_A))) already_Adv)	er ist klug schon	er ist schlau schon
+PredVPS (UsePron she_Pron) (ComplV2 love_V2 (DetCN aPl_Det (AdjCN (PositA heavy_A) (UseN fish_N))))	sie liebt schwere Fische	sie liebt schweren Fische
+PredVPS (UsePron she_Pron) (AdvVP (ComplV2 understand_V2 (UsePron he_Pron)) already_Adv)	sie versteht ihn schon	sie versteht ihn schon
+PredVPS (DetCN the_Det (AdjCN (PositA white_A) (AdjCN (PositA black_A) (UseN animal_N)))) (ComplV2 buy_V2 (UsePron she_Pron))	das weiße schwarze Tier kauft sie	das weiße schwarze Tier kauft sie
+PredVPS (DetCN aPl_Det (UseN bird_N)) (UseComp (CompAP (PositA good_A)))	Vögel sind gut	Vögel sind gut
+PredVPS (UsePron they_Pron) (ComplV2 teach_V2 (UsePron he_Pron))	sie unterrichten ihn	sie unterrichten ihn
+PredVPS (UsePron he_Pron) (ComplV2 break_V2 (UsePron she_Pron))	er zerschlägt sie	er bricht sie
+PredVPS (DetCN thePl_Det (UseN flower_N)) (ComplV2 teach_V2 (UsePron she_Pron))	die Blumen unterrichten sie	die Blumen unterrichten sie
+PredVPS (UsePron they_Pron) (AdvVP (UseV play_V) now_Adv)	sie spielen jetzt	sie spielen jetzt
+PredVPS (UsePron they_Pron) (AdvVP (UseComp (CompAP (PositA young_A))) now_Adv)	sie sind jung jetzt	sie sind jung jetzt
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA big_A)))	er ist groß	er ist groß
+PredVPS (DetCN thePl_Det (UseN cat_N)) (UseComp (CompAP (PositA cold_A)))	die Katzen sind kalt	die Katzen sind kalt
+PredVPS (UsePron she_Pron) (AdvVP (ComplV2 see_V2 (UsePron she_Pron)) (PrepNP in_Prep (DetCN the_Det (UseN cat_N))))	sie sieht sie in der Katze	sie sieht sie in der Katze
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA heavy_A)))	sie sind schwer	sie sind schwer
+PredVPS (DetCN thePl_Det (AdjCN (PositA small_A) (UseN cow_N))) (UseV play_V)	die kleinen Kühe spielen	die kleinen Kühe spielen
+PredVPS (DetCN a_Det (AdjCN (PositA green_A) (AdjCN (PositA yellow_A) (UseN train_N)))) (AdvVP (UseComp (CompAP (PositA clean_A))) (PrepNP on_Prep (DetCN aPl_Det (UseN train_N))))	ein grüner gelber Zug ist rein auf Zügen	ein grüne gelbe Zug ist sauber auf Züge
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA heavy_A)))	er ist schwer	er ist schwer
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA black_A)))	er ist schwarz	er ist schwarz
+PredVPS (DetCN the_Det (UseN bird_N)) (UseComp (CompAP (PositA new_A)))	der Vogel ist neu	der Vogel ist neu
+PredVPS (UsePron she_Pron) (AdvVP (UseV travel_V) now_Adv)	sie reist jetzt	sie reist jetzt
+PredVPS (UsePron they_Pron) (UseV walk_V)	sie gehen	sie laufen
+PredVPS (UsePron they_Pron) (UseV walk_V)	sie gehen	sie laufen
+PredVPS (DetCN a_Det (AdjCN (PositA young_A) (AdjCN (PositA old_A) (UseN fish_N)))) (AdvVP (AdvVP (UseV travel_V) already_Adv) already_Adv)	ein junger alter Fisch reist schon schon	ein junge alte Fisch reist schon schon
+PredVPS (UsePron they_Pron) (AdvVP (UseComp (CompAP (PositA dirty_A))) already_Adv)	sie sind schmutzig schon	sie sind dreckig schon
+PredVPS (DetCN the_Det (UseN baby_N)) (AdvVP (AdvVP (AdvVP (UseV walk_V) already_Adv) now_Adv) (PrepNP on_Prep (DetCN aPl_Det (UseN house_N))))	das Baby geht schon jetzt auf Häusern	das Baby läuft schon jetzt auf Häusern
+PredVPS (UsePron he_Pron) (AdvVP (UseComp (CompAP (PositA blue_A))) now_Adv)	er ist blau jetzt	er ist blau jetzt
+PredVPS (DetCN a_Det (AdjCN (PositA young_A) (AdjCN (PositA red_A) (UseN cow_N)))) (AdvVP (AdvVP (AdvVP (UseV play_V) already_Adv) already_Adv) already_Adv)	eine junge rote Kuh spielt schon schon schon	eine junge rote Kuh spielt schon schon schon
+PredVPS (UsePron they_Pron) (UseComp (CompAP (PositA heavy_A)))	sie sind schwer	sie sind schwer
+PredVPS (DetCN thePl_Det (AdjCN (PositA new_A) (UseN train_N))) (ComplV2 find_V2 (DetCN thePl_Det (AdjCN (PositA warm_A) (UseN music_N))))	die neuen Züge finden die warmen Musiken	die neuen Züge finden die warmen Musiken
+PredVPS (UsePron she_Pron) (ComplV2 see_V2 (UsePron they_Pron))	sie sieht sie	sie sieht sie
+PredVPS (DetCN aPl_Det (AdjCN (PositA clever_A) (UseN cat_N))) (ComplV2 wait_V2 (UsePron she_Pron))	kluge Katzen warten auf sie	schlauen Katzen warten auf sie
+PredVPS (DetCN the_Det (AdjCN (PositA cold_A) (UseN train_N))) (ComplV2 drink_V2 (DetCN the_Det (AdjCN (PositA white_A) (UseN beer_N))))	der kalte Zug trinkt das weiße Bier	der kalte Zug trinkt das weiße Bier
+PredVPS (DetCN the_Det (UseN girl_N)) (ComplV2 kill_V2 (UsePron she_Pron))	das Mädchen tötet sie	das Mädchen tötet sie
+PredVPS (UsePron she_Pron) (ComplV2 break_V2 (UsePron she_Pron))	sie zerschlägt sie	sie bricht sie
+PredVPS (UsePron they_Pron) (UseV go_V)	sie gehen	sie gehen
+PredVPS (UsePron she_Pron) (UseV live_V)	sie lebt	sie lebt
+PredVPS (UsePron he_Pron) (UseComp (CompAP (PositA dirty_A)))	er ist schmutzig	er ist dreckig
+PredVPS (UsePron he_Pron) (ComplV2 drink_V2 (UsePron he_Pron))	er trinkt ihn	er trinkt ihn
+PredVPS (UsePron she_Pron) (UseComp (CompAP (PositA young_A)))	sie ist jung	sie ist jung
+PredVPS (DetCN a_Det (AdjCN (PositA dirty_A) (AdjCN (PositA bad_A) (UseN boat_N)))) (UseV come_V)	ein schmutziges schlechtes Boot kommt	ein dreckige schlechte Boot kommt
+PredVPS (DetCN a_Det (AdjCN (PositA clean_A) (UseN cow_N))) (UseV travel_V)	eine reine Kuh reist	eine saubere Kuh reist
+PredVPS (DetCN aPl_Det (AdjCN (PositA big_A) (AdjCN (PositA ready_A) (UseN ship_N)))) (UseComp (CompAP (PositA yellow_A)))	große fertige Schiffe sind gelb	großen bereiten Schiffe sind gelb
+
+172 msec
+MicroLang> See you.
+0 msec
